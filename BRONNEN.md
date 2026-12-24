@@ -1,0 +1,30 @@
+# Bronnen en licenties
+
+## Het standbeeld
+
+Desiderius Erasmus, Louis Royer (1793-1868), 1837. KB, nationale bibliotheek, Den Haag. Publiek domein.
+
+## Eigen materiaal
+
+| Wat | Maker | Licentie |
+|---|---|---|
+| [22 foto's](bronmateriaal/fotos-olaf-janssen), 24 december 2026 | Olaf Janssen | CC BY-SA 4.0 |
+| [Video](bronmateriaal/video/rondje-om-erasmus.mp4), 24 december 2026. Verkleind en zonder geluid | Olaf Janssen | CC BY-SA 4.0 |
+| 3D-modellen, animaties, werkbeelden en verslag | Olaf Janssen, gemaakt met Claude | CC BY-SA 4.0 |
+
+## Foto's van Wikimedia Commons
+
+Gebruikt voor de stappen 2 en 3. In deze repo staan verkleinde kopieën.
+
+| Foto | Maker | Licentie |
+|---|---|---|
+| [Wikimedia Nederland Nieuwjaarsborrel 2014 in het Nationaal Archief (21).JPG](https://commons.wikimedia.org/wiki/File:Wikimedia_Nederland_Nieuwjaarsborrel_2014_in_het_Nationaal_Archief_(21).JPG) | S.J. de Waard | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| [ErasmusTheHague.jpg](https://commons.wikimedia.org/wiki/File:ErasmusTheHague.jpg) | [Vysotsky](https://commons.wikimedia.org/wiki/User:Vysotsky) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+Het model van stap 3 (`3d-modellen/stadia/3-naar-commons-fotos.stl`) is een bewerking van de foto van S.J. de Waard. Vermeld bij hergebruik van dat bestand ook zijn naam. De eindversie is opnieuw berekend uit het eigen materiaal.
+
+Alleen bekeken om de hoogte te schatten, niet opgenomen: [Women Tech Storm 2018 - 3.jpg](https://commons.wikimedia.org/wiki/File:Women_Tech_Storm_2018_-_3.jpg), [Michelle Boon](https://commons.wikimedia.org/wiki/User:Michelle_Boon), CC BY-SA 4.0.
+
+## KB-logo
+
+Op het schildje en de voet van de buste staat het KB-logo, nagetekend van [Logo Koninklijke Bibliotheek wordmark.svg](https://commons.wikimedia.org/wiki/File:Logo_Koninklijke_Bibliotheek_wordmark.svg). Koninklijke Bibliotheek, CC BY-SA 3.0. Het logo kan daarnaast als merk beschermd zijn: gebruik het niet alsof een eigen product van de KB komt. Wie een versie zonder logo wil, gebruikt `erasmus-heel-beeld.stl`.
