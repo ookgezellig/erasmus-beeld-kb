@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Erasmus in 3D</title>
+<meta name="description" content="Draai het standbeeld van Erasmus in de KB rond, download het 3D-model en print hem zelf.">
+<meta property="og:title" content="Erasmus in 3D">
+<meta property="og:description" content="Het standbeeld van Erasmus in de KB als 3D-model, gemaakt met foto's, een video en Claude 3D Builds.">
+<meta property="og:image" content="https://ookgezellig.github.io/erasmus-beeld-kb/delen/02-erasmus-rondom.jpg">
+<meta property="og:url" content="https://ookgezellig.github.io/erasmus-beeld-kb/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232c3a34'/%3E%3Cpath d='M5 14q11-10 22 0l-3 7H8z' fill='%23dcc7a8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site/stijl.css">
+<script type="module" src="site/model-viewer.min.js"></script>
+</head>
+<body>
+<header class="zaal">
+ <div class="maat">
+  <div class="tekst">
+   <h1>Erasmus in&nbsp;3D</h1>
+   <p>Het standbeeld van Desiderius Erasmus in de KB, gemaakt door Louis Royer in 1837. Nu ook om rond te draaien, te downloaden en zelf te printen.</p>
+   <a class="knop" href="#printen">Print hem zelf</a>
+   <span class="zacht">Of lees eerst <a href="bouwverhaal.html">het bouwverhaal</a>.</span>
+  </div>
+  <div class="beeld">
+   <model-viewer id="mv" src="site/erasmus.glb" alt="3D-model van het standbeeld van Erasmus. Sleep om het rond te draaien." camera-controls touch-action="pan-y" disable-pan camera-orbit="-18deg 84deg 6.2m" min-camera-orbit="auto 40deg 2.2m" max-camera-orbit="auto 100deg 7m" camera-target="0m 1.15m 0m" field-of-view="25deg" interaction-prompt="none" shadow-intensity="0.9" shadow-softness="0.8" exposure="0.92" environment-image="legacy">
+   </model-viewer>
+   <svg id="lijn" aria-hidden="true"></svg>
+   <noscript><img src="site/stappen/stap-9.jpg" alt="Het 3D-model van Erasmus"></noscript>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="deel">
+ <div class="maat">
+  <div class="kop"><h2>Van pop naar standbeeld</h2><p>Het model ontstond op één dag, 24 december 2026, in negen stappen. Schuif erdoorheen.</p></div>
+  <div class="stappen">
+   <div class="plaat"><img id="plaat" src="site/stappen/stap-1.jpg" width="600" height="900" alt="Stap 1, schets"></div>
+   <div class="uitleg">
+    <div aria-live="polite"><span id="nr">Stap 1 van 9</span><h3 id="naam">Schets</h3><p id="wat">Bollen, buizen en blokken, om de houding en de verhoudingen vast te leggen.</p></div>
+    <label for="schuif">Kies een stap</label>
+    <input id="schuif" type="range" min="1" max="9" value="1" step="1">
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="deel vlak">
+ <div class="maat">
+  <div class="tweeluik">
+   <div>
+    <h2>Een gewone camera was genoeg</h2><br>
+    <p>Voor dit model is geen scanapparaat gebruikt. De basis was 22 foto's en een video van anderhalve minuut, gemaakt tijdens een rondje om het beeld.</p>
+    <p>Uit de overlap tussen die beelden is de vorm berekend. Dat heet fotogrammetrie. Daarna zijn het gezicht, het bont, het boek en de zuil uitgewerkt met de foto's ernaast. Dat gebeurde in gesprek met Claude, in Claude 3D Builds.</p>
+    <p><a class="knop" href="bouwverhaal.html">Lees het bouwverhaal</a></p>
+   </div>
+   <figure style="margin:0"><img loading="lazy" src="beelden/werkbeelden/13-voor-en-na-boek-en-zuil.jpg" alt="Boek en zuil: links de foto, midden de vorige versie, rechts de verfijnde versie"><figcaption>Links de foto, midden de vorige versie, rechts het eindresultaat.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="deel">
+ <div class="maat">
+  <div class="kop"><h2>De maten</h2><p>De tekening is uit het 3D-model gehaald. De hoogte van 2,30 meter is een schatting, dus alle andere maten zijn dat ook.</p></div>
+  <a href="beelden/bouwtekeningen/01-aanzichten-met-maten.png"><img loading="lazy" src="beelden/bouwtekeningen/01-aanzichten-met-maten.png" width="2700" height="2060" alt="Bouwtekening: vier aanzichten en een bovenaanzicht, met maten in millimeters"></a>
+ </div>
+</section>
+
+<section class="deel vlak" id="printen">
+ <div class="maat">
+  <div class="kop"><h2>Print hem zelf</h2><p>Drie bestanden, klaar voor je slicer. Elke print past in een middag.</p></div>
+  <a href="beelden/bouwtekeningen/03-printversies-met-maten.png"><img loading="lazy" src="beelden/bouwtekeningen/03-printversies-met-maten.png" width="3780" height="1660" alt="Tekening van de drie printversies met maten"></a>
+  <br>
+  <div class="rol"><table>
+   <tr><th>Download (STL)</th><th>Hoogte</th><th>Printtijd</th><th>Filament</th></tr>
+   <tr><td><a href="3d-modellen/printen/erasmus-heel-beeld.stl" download>Heel beeld</a>, 26 MB</td><td>12,2 cm</td><td>2 u 07</td><td>42 g</td></tr>
+   <tr><td><a href="3d-modellen/printen/erasmus-heel-beeld-kb-schildje.stl" download>Heel beeld met KB-schildje</a>, 26 MB</td><td>12,2 cm</td><td>2 u 09</td><td>43 g</td></tr>
+   <tr><td><a href="3d-modellen/printen/erasmus-buste.stl" download>Buste</a>, 22 MB</td><td>9,9 cm</td><td>2 u 13</td><td>56 g</td></tr>
+  </table></div>
+  <br>
+  <p><strong>Instellingen:</strong> PLA, laagdikte 0,20 mm, 15% vulling, organische supports overal, brim van 3 mm. De tijden zijn berekend voor een Prusa CORE One met een nozzle van 0,4 mm.</p>
+  <p><strong>Nog niet getest:</strong> geen van de bestanden is al echt geprint. Kijk in het lagenvoorbeeld vooral naar de supports onder de kin en de mouw.</p>
+ </div>
+</section>
+
+<section class="deel">
+ <div class="maat tweeluik">
+  <div>
+   <h2>Verder bewerken</h2><br>
+   <p>Gebruik de modellen in een presentatie, een website of een eigen ontwerp.</p>
+   <p><a href="3d-modellen/bekijken/erasmus-licht.glb" download>Licht model, GLB (8 MB)</a><br>
+   <a href="3d-modellen/bekijken/erasmus-hoge-resolutie.glb" download>Alle details, GLB (69 MB)</a><br>
+   <a href="3d-modellen/bekijken/erasmus-hoge-resolutie-200mm.stl" download>Zonder tekst en logo, 20 cm, STL (63 MB)</a></p>
+   <p>Foto's, tussenstappen en scripts staan op <a href="https://github.com/ookgezellig/erasmus-beeld-kb">GitHub</a>.</p>
+  </div>
+  <div>
+   <h2>Hoe precies is het?</h2><br>
+   <p>Het model is een goede benadering, geen wetenschappelijke scan. De houding en de grote vormen zijn berekend. De ogen, het haar en de zuil zijn deels van foto's overgetrokken of nagetekend.</p>
+   <p><a href="bouwverhaal.html#wat-is-gemeten-en-wat-niet">Bekijk wat gemeten is en wat niet</a></p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="maat">
+ <p>Olaf Janssen / KB, nationale bibliotheek, 2026. Gemaakt met Claude 3D Builds. Alles op deze site valt onder <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl">CC BY-SA 4.0</a>. Voor twee foto's van Wikimedia Commons en het KB-logo gelden <a href="https://github.com/ookgezellig/erasmus-beeld-kb/blob/main/BRONNEN.md">eigen makers en voorwaarden</a>.</p>
+</div></footer>
+
+<script>
+const S=[["Schets","Bollen, buizen en blokken, om de houding en de verhoudingen vast te leggen."],["Eerste model","Gebouwd uit losse CAD-vormen. Herkenbaar, maar nog een poppetje."],["Geboetseerd naar een foto","De voorkant volgt een foto van Wikimedia Commons. De achterkant is verzonnen."],["Losse meetpunten","Opnieuw begonnen met eigen foto's en een video: 44.000 punten die op meerdere beelden zijn herkend."],["Puntenwolk","1,1 miljoen punten. De kleur laat zien welke kant het oppervlak op wijst."],["Ruwe scan","Het eerste gesloten oppervlak, met gaten en ruis rond de baret."],["Opgeschoonde scan","De vorm klopt nu rondom, maar het beeld is te glad."],["Gezicht en reliëf","Ogen, mond en beitelsporen komen terug. Vlekken in het steen worden per ongeluk hobbels."],["Verfijnde versie","De vlekken zijn weg. Zuil, boek, bont, haar en baret zijn opnieuw uitgewerkt."]];
+const $=i=>document.getElementById(i);
+$("schuif").addEventListener("input",e=>{const n=+e.target.value,[a,b]=S[n-1];$("plaat").src=`site/stappen/stap-${n}.jpg`;$("plaat").alt=`Stap ${n}, ${a.toLowerCase()}`;$("nr").textContent=`Stap ${n} van 9`;$("naam").textContent=a;$("wat").textContent=b;e.target.setAttribute("aria-valuetext",`Stap ${n}: ${a}`)});
+addEventListener("load",()=>{for(let i=2;i<10;i++)new Image().src=`site/stappen/stap-${i}.jpg`});
+// Maatlijn naast het beeld: volgt de camera
+const mv=$("mv"),sv=$("lijn");
+["onder","boven"].forEach((n,i)=>{const h=document.createElement("div");h.slot="hotspot-"+n;h.dataset.position=`0m ${i?2.3:0}m 0m`;mv.append(h)});
+function maat(){const o=mv.queryHotspot&&mv.queryHotspot("hotspot-onder"),b=mv.queryHotspot&&mv.queryHotspot("hotspot-boven");if(!o||!b)return;
+ const y0=b.canvasPosition.y,y1=o.canvasPosition.y,x=Math.min(o.canvasPosition.x+(y1-y0)*.31,mv.clientWidth-14);
+ sv.innerHTML=`<line x1="${x}" x2="${x}" y1="${y0}" y2="${y1}"/><line x1="${x-9}" x2="${x+9}" y1="${y0}" y2="${y0}"/><line x1="${x-9}" x2="${x+9}" y1="${y1}" y2="${y1}"/><path d="M${x} ${y0}l-4 12h8zM${x} ${y1}l-4-12h8z"/><text transform="translate(${x-9} ${(y0+y1)/2}) rotate(-90)" text-anchor="middle">2,30 m (geschat)</text>`}
+mv.addEventListener("load",()=>requestAnimationFrame(maat));mv.addEventListener("camera-change",maat);addEventListener("resize",()=>setTimeout(maat,150));
+</script>
+</body>
+</html>

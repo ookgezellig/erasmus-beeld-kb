@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="nl">
+<!-- Gemaakt met site/bouw.py uit BOUWVERHAAL.md. Pas dat bestand aan, niet dit. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Het bouwverhaal van Erasmus in 3D</title>
+<meta name="description" content="Hoe een stenen Erasmus in één dag een 3D-model werd, met alle omwegen, schetsen en tussenversies.">
+<meta property="og:title" content="Het bouwverhaal van Erasmus in 3D">
+<meta property="og:image" content="https://ookgezellig.github.io/erasmus-beeld-kb/delen/02-erasmus-rondom.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232c3a34'/%3E%3Cpath d='M5 14q11-10 22 0l-3 7H8z' fill='%23dcc7a8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site/stijl.css">
+</head>
+<body>
+<header class="kruim"><div class="maat"><a href="index.html">Terug naar Erasmus in 3D</a></div></header>
+<main class="maat verhaal">
+<nav aria-label="Inhoud"><ol><li><a href="#1-schets">Schets</a></li><li><a href="#2-eerste-cad-model">Eerste CAD-model</a></li><li><a href="#3-geboetseerd-naar-een-foto">Geboetseerd naar een foto</a></li><li><a href="#4-opnieuw-beginnen-nu-met-metingen">Opnieuw beginnen, nu met metingen</a></li><li><a href="#5-van-losse-punten-naar-een-puntenwolk">Van losse punten naar een puntenwolk</a></li><li><a href="#6-ruwe-scan">Ruwe scan</a></li><li><a href="#7-opgeschoonde-scan">Opgeschoonde scan</a></li><li><a href="#8-gezicht-en-reliëf">Gezicht en reliëf</a></li><li><a href="#9-verfijning">Verfijning</a></li><li><a href="#10-bouwtekeningen">Bouwtekeningen</a></li><li><a href="#11-printbestanden">Printbestanden</a></li></ol><p style="margin:.6em 0"><a href="#wat-is-gemeten-en-wat-niet">Wat is gemeten en wat niet</a></p><p style="margin:.6em 0"><a href="#wat-we-ervan-leerden">Wat we ervan leerden</a></p></nav>
+<article>
+<h1 id="het-bouwverhaal">Het bouwverhaal</h1>
+<p>Hoe een stenen Erasmus van 2,30 meter in één dag een 3D-model werd, met alle omwegen, schetsen en tussenversies.</p>
+<p>Op 24 december 2026 vroeg <a href="https://commons.wikimedia.org/wiki/User:OlafJanssen">Olaf Janssen</a> van de KB aan Claude, een AI-assistent, om een 3D-model van het standbeeld van Erasmus in Den Haag. Olaf vroeg, fotografeerde en keek kritisch. Claude modelleerde, rekende en tekende. Het model stond de hele dag naast het gesprek open in <strong>Claude 3D Builds</strong>, zodat elke verandering meteen te zien was. Tussen de eerste schets en de verfijnde versie zat ruim zeven uur.</p>
+<figure><a href="beelden/evolutie-overzicht.jpg"><img loading="lazy" src="beelden/evolutie-overzicht.jpg" width="1440" height="2346" alt="De negen stappen naast elkaar"></a><figcaption>De negen stappen naast elkaar</figcaption></figure>
+<p>▶ <a href="beelden/evolutie-van-het-beeld.mp4">Bekijk de negen stappen als video</a></p>
+<h2 id="1-schets">1. Schets</h2>
+<p>De eerste vraag was simpel: maak een 3D-model van dit standbeeld, met als basis een <a href="https://commons.wikimedia.org/wiki/Category:Erasmus_statue_Koninklijke_Bibliotheek">categorie op Wikimedia Commons</a>. Op sommige foto's daar draagt Erasmus een giraf of een keycord. Die moesten weg: alleen het beeld zelf telt.</p>
+<p>Binnen enkele minuten stond er een pop van bollen, buizen en blokken. Mooi was die niet, en dat hoefde ook niet. De pop legde vast hoe Erasmus staat en hoe de verhoudingen liggen: waar de baret eindigt, waar de rechterhand de papierrol vasthoudt, hoe hoog de zuil is waar het boek op rust. Het resultaat is stap 1 in het overzicht hierboven, en als bestand te bekijken: <a href="3d-modellen/stadia/1-schets.stl">1-schets.stl</a>.</p>
+<h2 id="2-eerste-cad-model">2. Eerste CAD-model</h2>
+<p>Daarna bouwde Claude het beeld op uit gewone CAD-vormen: een mantel, een kraag, een baret, een boek op een zuil. CAD is de techniek waarmee ook machineonderdelen worden ontworpen.</p>
+<figure><a href="beelden/werkbeelden/18-eerste-cad-model-vier-kanten.jpg"><img loading="lazy" src="beelden/werkbeelden/18-eerste-cad-model-vier-kanten.jpg" width="1280" height="960" alt="Het eerste CAD-model van vier kanten"></a><figcaption>Het eerste CAD-model van vier kanten</figcaption></figure>
+<p>Herkenbaar, maar het bleef een poppetje. Ook met een pluizige kraag en een echt gezicht erbij leek het meer op een schaakstuk dan op het werk van een beeldhouwer.</p>
+<figure><a href="beelden/werkbeelden/19-eerste-cad-model-details.jpg"><img loading="lazy" src="beelden/werkbeelden/19-eerste-cad-model-details.jpg" width="1400" height="1400" alt="Details van een volgende versie, met bontkraag en gezicht"></a><figcaption>Details van een volgende versie, met bontkraag en gezicht</figcaption></figure>
+<p>Olafs oordeel: het lijkt nog niet heel erg op het beeld op de foto.</p>
+<h2 id="3-geboetseerd-naar-een-foto">3. Geboetseerd naar een foto</h2>
+<p>In de volgende ronde diende één foto van Commons als mal. Claude trok de omtrek over (rood) en tekende daarbinnen een dieptekaart (grijs): licht ligt naar voren, donker ligt dieper. Zo kwamen de plooien, de gordel en de zoom op hun plek.</p>
+<figure><a href="beelden/werkbeelden/20-omtrek-en-plooien-overgetrokken.jpg"><img loading="lazy" src="beelden/werkbeelden/20-omtrek-en-plooien-overgetrokken.jpg" width="936" height="1200" alt="Links de overgetrokken omtrek, rechts de dieptekaart"></a><figcaption>Links de overgetrokken omtrek, rechts de dieptekaart</figcaption></figure>
+<p>Van voren klopte het nu aardig:</p>
+<figure><a href="beelden/werkbeelden/21-foto-en-geboetseerd-model.jpg"><img loading="lazy" src="beelden/werkbeelden/21-foto-en-geboetseerd-model.jpg" width="996" height="1284" alt="Links de foto, rechts het geboetseerde model"></a><figcaption>Links de foto, rechts het geboetseerde model</figcaption></figure>
+<figure><a href="beelden/werkbeelden/22-gezicht-foto-en-geboetseerd-model.jpg"><img loading="lazy" src="beelden/werkbeelden/22-gezicht-foto-en-geboetseerd-model.jpg" width="1680" height="920" alt="Het gezicht op de foto en in het geboetseerde model"></a><figcaption>Het gezicht op de foto en in het geboetseerde model</figcaption></figure>
+<p>Maar draai het model een kwartslag en het valt door de mand. De foto's lieten alleen de voorkant zien, dus de zijkanten, de rug en de diepte waren geraden. Links in dit werkbeeld heeft de mouw helemaal geen plooien meer:</p>
+<figure><a href="beelden/werkbeelden/23-geboetseerd-model-opzij.jpg"><img loading="lazy" src="beelden/werkbeelden/23-geboetseerd-model-opzij.jpg" width="1800" height="1800" alt="Het geboetseerde model van drie kanten, in stroken onder elkaar"></a><figcaption>Het geboetseerde model van drie kanten, in stroken onder elkaar</figcaption></figure>
+<p>De hoogte van het echte beeld werd intussen geschat met een <a href="https://commons.wikimedia.org/wiki/File:Women_Tech_Storm_2018_-_3.jpg">groepsfoto</a> waarop mensen voor het beeld staan: ongeveer 2,30 meter, met beide sokkels. Het is nog niet nagemeten.</p>
+<p><em>De foto in de beelden van deze stap is van S.J. de Waard, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>. Zie <a href="https://github.com/ookgezellig/erasmus-beeld-kb/blob/main/BRONNEN.md">BRONNEN.md</a>.</em></p>
+<h2 id="4-opnieuw-beginnen-nu-met-metingen">4. Opnieuw beginnen, nu met metingen</h2>
+<p>Olaf liep naar het beeld en maakte <a href="https://github.com/ookgezellig/erasmus-beeld-kb/tree/main/bronmateriaal/fotos-olaf-janssen">22 foto's</a>, ook van achteren en vanaf een stoel van boven. Daarna filmde hij een <a href="bronmateriaal/video/rondje-om-erasmus.mp4">rondje om het beeld</a> van anderhalve minuut.</p>
+<p>Dat was het keerpunt. Uit de video kwamen honderden losse beelden, die elkaar allemaal een beetje overlappen:</p>
+<figure><a href="beelden/werkbeelden/24-beelden-uit-de-video.jpg"><img loading="lazy" src="beelden/werkbeelden/24-beelden-uit-de-video.jpg" width="1900" height="2046" alt="Overzicht van losse beelden uit de video"></a><figcaption>Overzicht van losse beelden uit de video</figcaption></figure>
+<p>Met zoveel overlap hoefde de vorm niet meer op het oog geboetseerd te worden, maar kon hij worden <strong>berekend</strong>. Die techniek heet fotogrammetrie. De software zoekt dezelfde plekjes in het steen op verschillende beelden. Daaruit leidt ze af waar de camera stond, en waar die plekjes in de ruimte zitten.</p>
+<p>In de tekening hieronder is elke groene stip een videobeeld en elk oranje nummer een foto. Zo is te zien hoe Olaf om het beeld heen liep. Links van boven, rechts schuin van opzij:</p>
+<figure><a href="beelden/werkbeelden/25-camerastandpunten.jpg"><img loading="lazy" src="beelden/werkbeelden/25-camerastandpunten.jpg" width="2000" height="1000" alt="Erasmus als witte puntenwolk, met daaromheen de berekende plaatsen van de camera"></a><figcaption>Erasmus als witte puntenwolk, met daaromheen de berekende plaatsen van de camera</figcaption></figure>
+<h2 id="5-van-losse-punten-naar-een-puntenwolk">5. Van losse punten naar een puntenwolk</h2>
+<p>Het eerste resultaat was een ijle wolk van 44.000 punten. Erasmus is er al in te herkennen:</p>
+<figure><a href="beelden/werkbeelden/26-losse-meetpunten-opzij.jpg"><img loading="lazy" src="beelden/werkbeelden/26-losse-meetpunten-opzij.jpg" width="1300" height="900" alt="De losse meetpunten, van twee kanten"></a><figcaption>De losse meetpunten, van twee kanten</figcaption></figure>
+<p>Vervolgens rekende de computer voor elk beeld uit hoe ver ieder stukje steen van de camera af ligt. Links staat telkens de foto. In het midden geeft de kleur aan welke kant het oppervlak op wijst. Rechts staat hetzelfde als grijs reliëf.</p>
+<figure><a href="beelden/werkbeelden/01-foto-richting-relief.jpg"><img loading="lazy" src="beelden/werkbeelden/01-foto-richting-relief.jpg" width="2600" height="715" alt="Foto, richting van het oppervlak en reliëf naast elkaar"></a><figcaption>Foto, richting van het oppervlak en reliëf naast elkaar</figcaption></figure>
+<p>Alles samen leverde dat 1,1 miljoen punten op.</p>
+<h2 id="6-ruwe-scan">6. Ruwe scan</h2>
+<p>Van de punten werd een gesloten oppervlak gemaakt. Dat ging niet meteen goed. Rond de baret zaten uitsteeksels, bovenop een gat, en de schouders leken door motten aangevreten:</p>
+<figure><a href="beelden/werkbeelden/27-hoofd-ruwe-scan.jpg"><img loading="lazy" src="beelden/werkbeelden/27-hoofd-ruwe-scan.jpg" width="2500" height="1000" alt="Het hoofd in de ruwe scan, van tien kanten"></a><figcaption>Het hoofd in de ruwe scan, van tien kanten</figcaption></figure>
+<p>Dat is geen toeval. Van achteren staat Erasmus in zijn eigen schaduw, en de baret is glad en egaal. De software vindt daar weinig herkenbare plekjes.</p>
+<h2 id="7-opgeschoonde-scan">7. Opgeschoonde scan</h2>
+<p>Na het opschonen klopte de vorm rondom, ook de rug die eerst verzonnen was:</p>
+<figure><a href="beelden/werkbeelden/04-opgeschoonde-scan-rondom.jpg"><img loading="lazy" src="beelden/werkbeelden/04-opgeschoonde-scan-rondom.jpg" width="2160" height="2000" alt="De opgeschoonde scan van acht kanten"></a><figcaption>De opgeschoonde scan van acht kanten</figcaption></figure>
+<p>Het opschonen had een prijs. Met de ruis waren ook de beitelsporen verdwenen: het beeld was, in Olafs woorden, "een beetje te uitgepolijst". Vooral het gezicht was vaag.</p>
+<figure><a href="beelden/hoofd-voor.jpg"><img loading="lazy" src="beelden/hoofd-voor.jpg" width="2000" height="1000" alt="Het hoofd van acht kanten, nog zonder scherpe ogen en mond"></a><figcaption>Het hoofd van acht kanten, nog zonder scherpe ogen en mond</figcaption></figure>
+<p>De baret was lastig, omdat hij glad en egaal is. Daarom is hij opgemeten op foto's van bovenaf, met een raster eroverheen:</p>
+<figure><a href="beelden/werkbeelden/28-meetraster-baret.jpg"><img loading="lazy" src="beelden/werkbeelden/28-meetraster-baret.jpg" width="2030" height="1000" alt="Foto's van de baret met een meetraster"></a><figcaption>Foto's van de baret met een meetraster</figcaption></figure>
+<h2 id="8-gezicht-en-reliëf">8. Gezicht en reliëf</h2>
+<p>Twee dingen brachten de details terug.</p>
+<p><strong>Reliëf uit licht en schaduw.</strong> De scherpste close-ups werden op het model gelegd. Kleine verschillen in helderheid zijn omgezet in kleine hoogteverschillen. Zo kwamen het bont, de haarlokken en de plooien terug.</p>
+<figure><a href="beelden/werkbeelden/07-foto-model-relief.jpg"><img loading="lazy" src="beelden/werkbeelden/07-foto-model-relief.jpg" width="2600" height="1181" alt="Links de foto, midden het gladde model, rechts het reliëf uit de foto"></a><figcaption>Links de foto, midden het gladde model, rechts het reliëf uit de foto</figcaption></figure>
+<p><strong>Boetseren naar de foto.</strong> De oogleden, oogbollen, neusgaten en lippen zijn daarna met de hand gevormd, met de close-ups ernaast.</p>
+<figure><a href="beelden/werkbeelden/08-gezicht-boetseren.jpg"><img loading="lazy" src="beelden/werkbeelden/08-gezicht-boetseren.jpg" width="2600" height="1560" alt="Het gezicht op de foto's (boven) en in twee rondes van het model"></a><figcaption>Het gezicht op de foto's (boven) en in twee rondes van het model</figcaption></figure>
+<p>Er zat een addertje onder het gras. Een donkere vlek in het steen lijkt voor de computer op een schaduw, en dus op een kuil. Daardoor stond de mantel nu vol hobbels die in het echt niet bestaan:</p>
+<figure><a href="beelden/werkbeelden/10-beeld-met-relief-rondom.jpg"><img loading="lazy" src="beelden/werkbeelden/10-beeld-met-relief-rondom.jpg" width="2560" height="2380" alt="Het beeld met reliëf, met vlekkerige mantel"></a><figcaption>Het beeld met reliëf, met vlekkerige mantel</figcaption></figure>
+<h2 id="9-verfijning">9. Verfijning</h2>
+<p>Op de vraag wat Claude er zelf van vond, kwam een eerlijk rapport: een 8,5 voor de vorm, een 7 voor het gezicht en een 6,5 voor de details. Daarop volgde nog een ronde, onderdeel voor onderdeel.</p>
+<p><strong>Eerst een kaart.</strong> Bont vraagt om een andere aanpak dan gladde stof. Daarom kreeg elk onderdeel een eigen kleur:</p>
+<figure><a href="beelden/werkbeelden/32-onderdelenkaart.jpg"><img loading="lazy" src="beelden/werkbeelden/32-onderdelenkaart.jpg" width="1500" height="1607" alt="Het beeld met kleuren per onderdeel: baret, kraag, handen, gordel, boek, zuil, zoom"></a><figcaption>Het beeld met kleuren per onderdeel: baret, kraag, handen, gordel, boek, zuil, zoom</figcaption></figure>
+<p><strong>De mantel.</strong> Links de foto, daarnaast de vlekkerige versie, en rechts drie proeven om de vlekken weg te halen en de plooien te houden:</p>
+<figure><a href="beelden/werkbeelden/33-mantel-ontvlekken.jpg"><img loading="lazy" src="beelden/werkbeelden/33-mantel-ontvlekken.jpg" width="2400" height="2615" alt="Proeven om de mantel van vlekken te ontdoen"></a><figcaption>Proeven om de mantel van vlekken te ontdoen</figcaption></figure>
+<p><strong>De zuil.</strong> De zuil is achthoekig, met op elke kant hetzelfde gotische paneel. De foto's zijn digitaal platgelegd, alsof je er behang vanaf trekt:</p>
+<figure><a href="beelden/werkbeelden/30-zuil-uitgerold.jpg"><img loading="lazy" src="beelden/werkbeelden/30-zuil-uitgerold.jpg" width="1628" height="2600" alt="Een paneel van de zuil, platgelegd en met meetraster"></a><figcaption>Een paneel van de zuil, platgelegd en met meetraster</figcaption></figure>
+<p>Daarna is één paneel overgetrokken en achtmaal herhaald. De rode lijnen zijn de randen van het nieuwe model, over de foto gelegd als controle:</p>
+<figure><a href="beelden/werkbeelden/31-zuil-overgetrokken.jpg"><img loading="lazy" src="beelden/werkbeelden/31-zuil-overgetrokken.jpg" width="1900" height="1157" alt="De zuil: foto met rode controlelijnen, en het model ernaast"></a><figcaption>De zuil: foto met rode controlelijnen, en het model ernaast</figcaption></figure>
+<p><strong>Het boek</strong> ging op dezelfde manier. De losse vinger die meedoet is de linkerwijsvinger, die op het boek rust:</p>
+<figure><a href="beelden/werkbeelden/35-boek-overgetrokken.jpg"><img loading="lazy" src="beelden/werkbeelden/35-boek-overgetrokken.jpg" width="1900" height="1071" alt="Het boek: foto met rode controlelijnen, en het model ernaast"></a><figcaption>Het boek: foto met rode controlelijnen, en het model ernaast</figcaption></figure>
+<p><strong>Boek, hand en haar</strong> werden opgemeten op de close-ups:</p>
+<figure><a href="beelden/werkbeelden/29-meetraster-boek-hand-haar.jpg"><img loading="lazy" src="beelden/werkbeelden/29-meetraster-boek-hand-haar.jpg" width="2751" height="900" alt="Close-ups van boek, hand en haar met meetraster"></a><figcaption>Close-ups van boek, hand en haar met meetraster</figcaption></figure>
+<p><strong>De baret</strong> werd eerst weer helemaal glad gemaakt. Op die gladde vorm (rechts) zijn de naden daarna strak getekend:</p>
+<figure><a href="beelden/werkbeelden/34-baret-opnieuw.jpg"><img loading="lazy" src="beelden/werkbeelden/34-baret-opnieuw.jpg" width="1860" height="2454" alt="De baret: foto, vorige versie en gladde basis"></a><figcaption>De baret: foto, vorige versie en gladde basis</figcaption></figure>
+<p>Het resultaat, met links de foto, in het midden de vorige versie en rechts de nieuwe:</p>
+<figure><a href="beelden/werkbeelden/13-voor-en-na-boek-en-zuil.jpg"><img loading="lazy" src="beelden/werkbeelden/13-voor-en-na-boek-en-zuil.jpg" width="1680" height="3099" alt="Boek en zuil: foto, vorige versie en verfijnde versie"></a><figcaption>Boek en zuil: foto, vorige versie en verfijnde versie</figcaption></figure>
+<figure><a href="beelden/werkbeelden/14-voor-en-na-bont.jpg"><img loading="lazy" src="beelden/werkbeelden/14-voor-en-na-bont.jpg" width="1680" height="2644" alt="Bont: foto, vorige versie en verfijnde versie"></a><figcaption>Bont: foto, vorige versie en verfijnde versie</figcaption></figure>
+<figure><a href="beelden/werkbeelden/17-voor-en-na-mantel-en-rug.jpg"><img loading="lazy" src="beelden/werkbeelden/17-voor-en-na-mantel-en-rug.jpg" width="1680" height="2181" alt="Mantel en rug: foto, vorige versie en verfijnde versie"></a><figcaption>Mantel en rug: foto, vorige versie en verfijnde versie</figcaption></figure>
+<figure><a href="beelden/werkbeelden/16-voor-en-na-hoofd.jpg"><img loading="lazy" src="beelden/werkbeelden/16-voor-en-na-hoofd.jpg" width="1680" height="2896" alt="Hoofd: foto, vorige versie en verfijnde versie"></a><figcaption>Hoofd: foto, vorige versie en verfijnde versie</figcaption></figure>
+<p>Hetzelfde hoofd als bij stap 7, na de laatste ronde:</p>
+<figure><a href="beelden/hoofd-na.jpg"><img loading="lazy" src="beelden/hoofd-na.jpg" width="2000" height="1000" alt="Het hoofd van acht kanten in de verfijnde versie"></a><figcaption>Het hoofd van acht kanten in de verfijnde versie</figcaption></figure>
+<p>Niet alles is gelukt. Het kwastje aan de gordel is nog rommelig, de rechterhand heeft geen nagels, en het bont van de kraag is grover dan in het echt.</p>
+<h2 id="10-bouwtekeningen">10. Bouwtekeningen</h2>
+<p>Bij een echt bouwwerk komen de tekeningen eerst. Hier was het andersom: Louis Royer maakte het beeld in 1837, en deze tekeningen zijn achteraf uit het 3D-model gehaald. Alle maten volgen uit de geschatte hoogte van 2,30 meter.</p>
+<figure><a href="beelden/bouwtekeningen/01-aanzichten-met-maten.png"><img loading="lazy" src="beelden/bouwtekeningen/01-aanzichten-met-maten.png" width="2700" height="2060" alt="Vier aanzichten en een bovenaanzicht, met maten"></a><figcaption>Vier aanzichten en een bovenaanzicht, met maten</figcaption></figure>
+<p>Met een digitaal beeld kan iets wat met steen niet kan: het in plakken snijden. Bij doorsnede E steekt het boek schuin naar voren, met de hand erop, en bij G is de achthoekige voet van de zuil te zien.</p>
+<figure><a href="beelden/bouwtekeningen/02-doorsneden.png"><img loading="lazy" src="beelden/bouwtekeningen/02-doorsneden.png" width="2400" height="1500" alt="Het beeld op zeven hoogtes doorgesneden"></a><figcaption>Het beeld op zeven hoogtes doorgesneden</figcaption></figure>
+<h2 id="11-printbestanden">11. Printbestanden</h2>
+<p>Een beeld van 2,30 meter verkleinen tot 12 centimeter gaat niet vanzelf goed. Voor de prints is daarom een aparte versie gemaakt:</p>
+<ul>
+<li><strong>Dieper reliëf</strong>, omdat een nozzle van 0,4 mm fijne details anders wegstrijkt</li>
+<li><strong>Een hogere onderste sokkel</strong> bij het hele beeld, zodat de tekst op de achterkant past</li>
+<li><strong>Een KB-schildje</strong> aan de voorkant, bij één van de versies</li>
+<li><strong>Een buste</strong>, waarop het gezicht bij dezelfde printtijd veel groter uitkomt</li>
+</ul>
+<figure><a href="beelden/bouwtekeningen/03-printversies-met-maten.png"><img loading="lazy" src="beelden/bouwtekeningen/03-printversies-met-maten.png" width="3780" height="1660" alt="De drie printversies met maten"></a><figcaption>De drie printversies met maten</figcaption></figure>
+<p>Achterop staat wie het is, wie het maakte, waar het echte beeld te zien is en wanneer de print gemaakt is.</p>
+<figure><a href="beelden/kb-schildje-voor-en-achter.jpg"><img loading="lazy" src="beelden/kb-schildje-voor-en-achter.jpg" width="1600" height="1200" alt="Het hele beeld met KB-schildje, van voren en van achteren"></a><figcaption>Het hele beeld met KB-schildje, van voren en van achteren</figcaption></figure>
+<p>Op het moment van schrijven is er nog niets geprint. Dat hoofdstuk volgt.</p>
+<h2 id="wat-is-gemeten-en-wat-niet">Wat is gemeten en wat niet</h2>
+<p>Het model is een goede benadering, geen wetenschappelijke scan.</p>
+<div class="rol"><table>
+<thead>
+<tr>
+<th>Hoe</th>
+<th>Wat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Berekend</strong> uit foto's en video</td>
+<td>De houding, de verhoudingen, de handen, en de grote vormen en plooien rondom</td>
+</tr>
+<tr>
+<td><strong>Afgeleid</strong> uit licht en schaduw</td>
+<td>De fijne plooien, de strengen van de gordel en de streken in het bont</td>
+</tr>
+<tr>
+<td><strong>Overgetrokken of met de hand gevormd</strong></td>
+<td>Ogen, mond en neusgaten, de haarlokken, en de naden van de baret</td>
+</tr>
+<tr>
+<td><strong>Gemodelleerd</strong></td>
+<td>De zuil (één paneel, acht keer herhaald, want de kant tegen de mantel is niet te zien), de details van het boek, het vlechtpatroon van de bontrand en het haar links achter</td>
+</tr>
+<tr>
+<td><strong>Geschat</strong></td>
+<td>De absolute hoogte van 2,30 meter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="wat-we-ervan-leerden">Wat we ervan leerden</h2>
+<ol>
+<li><strong>Foto's van alle kanten zijn belangrijker dan mooie foto's.</strong> Goede foto's van voren gaven een overtuigende voorkant en een verzonnen achterkant.</li>
+<li><strong>Loop een rondje.</strong> Een video van anderhalve minuut leverde meer op dan losse detailfoto's, omdat de beelden elkaar overlappen.</li>
+<li><strong>Maak daarnaast close-ups.</strong> De video bepaalde de vorm, de close-ups gaven het beeld zijn huid terug.</li>
+<li><strong>Kijk kritisch.</strong> Bijna elke verbetering begon met een opmerking als "het gezicht is nog helemaal niet zo goed" of "te uitgepolijst".</li>
+<li><strong>Meet één echte maat.</strong> Eén afstand met een meetlint had de schatting van de hoogte overbodig gemaakt.</li>
+</ol>
+</article>
+</main>
+<footer><div class="maat"><p>Olaf Janssen / KB, nationale bibliotheek, 2026. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl">CC BY-SA 4.0</a>. Foto's van Wikimedia Commons en het KB-logo hebben <a href="https://github.com/ookgezellig/erasmus-beeld-kb/blob/main/BRONNEN.md">eigen makers en voorwaarden</a>.</p></div></footer>
+</body>
+</html>

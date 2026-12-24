@@ -1,5 +1,7 @@
 # Erasmus in 3D
 
+**[Bekijk de website, met een Erasmus die je rond kunt draaien](https://ookgezellig.github.io/erasmus-beeld-kb/)**
+
 Een 3D-model van het standbeeld van Desiderius Erasmus in de [KB, nationale bibliotheek](https://www.kb.nl/) in Den Haag, om te bekijken, te draaien en zelf te printen.
 
 Het beeld is gemaakt door Louis Royer (1793-1868) en dateert uit 1837. Het model is op één dag gemaakt, op 24 december 2026, door [Olaf Janssen](https://commons.wikimedia.org/wiki/User:OlafJanssen) (KB) samen met Claude, in **Claude 3D Builds**. Deze repo bevat het resultaat én [het bouwverhaal](BOUWVERHAAL.md), met alle omwegen erbij.
@@ -66,6 +68,7 @@ beelden/          animaties en vergelijkingen
 delen/            losse beelden voor intranet en dergelijke
 bronmateriaal/    foto's en video waar het model op gebaseerd is
 scripts/          de gebruikte code
+index.html, site/ de website (GitHub Pages)
 ```
 
 ## Licentie

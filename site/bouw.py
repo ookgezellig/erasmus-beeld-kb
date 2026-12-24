@@ -1,0 +1,43 @@
+"""Maakt bouwverhaal.html uit BOUWVERHAAL.md. Gebruik: python site/bouw.py (nodig: pip install markdown)"""
+import re, markdown, pathlib
+from PIL import Image
+W = pathlib.Path(__file__).resolve().parent.parent
+REPO = 'https://github.com/ookgezellig/erasmus-beeld-kb/'
+t = (W/'BOUWVERHAAL.md').read_text(encoding='utf-8')
+t = re.sub(r'\*\*Inhoud\*\*.*?(?=^## 1\.)', '', t, flags=re.S | re.M)
+slug = lambda k, _=None: re.sub(r'[^\w\- ]', '', re.sub('<.*?>', '', k).lower()).replace(' ', '-')
+h = markdown.markdown(t, extensions=['tables', 'toc'], extension_configs={'toc': {'slugify': slug}})
+def plaat(m):
+    alt, src = m['alt'], m['src']; b, hh = Image.open(W/src).size
+    return f'<figure><a href="{src}"><img loading="lazy" src="{src}" width="{b}" height="{hh}" alt="{alt}"></a><figcaption>{alt}</figcaption></figure>'
+h = re.sub(r'<p><img alt="(?P<alt>[^"]*)" src="(?P<src>[^"]*)" ?/?></p>', plaat, h)
+h = h.replace('<table>', '<div class="rol"><table>').replace('</table>', '</table></div>')
+h = h.replace('href="bronmateriaal/fotos-olaf-janssen"', f'href="{REPO}tree/main/bronmateriaal/fotos-olaf-janssen"').replace('href="BRONNEN.md"', f'href="{REPO}blob/main/BRONNEN.md"')
+koppen = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', h)
+nav = '<ol>' + ''.join(f'<li><a href="#{i}">{re.sub(r"^[0-9]+[.] ", "", k)}</a></li>' for i, k in koppen if k[0].isdigit()) + '</ol>' + ''.join(f'<p style="margin:.6em 0"><a href="#{i}">{k}</a></p>' for i, k in koppen if not k[0].isdigit())
+(W/'bouwverhaal.html').write_text(f'''<!DOCTYPE html>
+<html lang="nl">
+<!-- Gemaakt met site/bouw.py uit BOUWVERHAAL.md. Pas dat bestand aan, niet dit. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Het bouwverhaal van Erasmus in 3D</title>
+<meta name="description" content="Hoe een stenen Erasmus in één dag een 3D-model werd, met alle omwegen, schetsen en tussenversies.">
+<meta property="og:title" content="Het bouwverhaal van Erasmus in 3D">
+<meta property="og:image" content="https://ookgezellig.github.io/erasmus-beeld-kb/delen/02-erasmus-rondom.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232c3a34'/%3E%3Cpath d='M5 14q11-10 22 0l-3 7H8z' fill='%23dcc7a8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site/stijl.css">
+</head>
+<body>
+<header class="kruim"><div class="maat"><a href="index.html">Terug naar Erasmus in 3D</a></div></header>
+<main class="maat verhaal">
+<nav aria-label="Inhoud">{nav}</nav>
+<article>
+{h}
+</article>
+</main>
+<footer><div class="maat"><p>Olaf Janssen / KB, nationale bibliotheek, 2026. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl">CC BY-SA 4.0</a>. Foto's van Wikimedia Commons en het KB-logo hebben <a href="{REPO}blob/main/BRONNEN.md">eigen makers en voorwaarden</a>.</p></div></footer>
+</body>
+</html>
+''', encoding='utf-8')
+print(len(koppen), 'hoofdstukken')

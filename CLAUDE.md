@@ -18,6 +18,13 @@
 - `BRONNEN.md`: makers en licenties. `delen/README.md`: voorbeeldtekst voor intranet.
 - Verandert het model, werk dan ook bij: de tabel met printtijden in `README.md`, de beelden in `beelden` en `delen`, en de bouwtekeningen.
 
+## Website
+
+- https://ookgezellig.github.io/erasmus-beeld-kb/ (GitHub Pages, branch `main`, map `/`). Een push naar `main` zet de site live.
+- `index.html` is met de hand gemaakt. `bouwverhaal.html` komt uit `BOUWVERHAAL.md`: draai na een wijziging `python site/bouw.py`.
+- `site/`: stijl, lettertypen, model-viewer en een licht 3D-model (`erasmus.glb`, gemaakt met `scripts/5-renders/glbklein.py`). Alles staat lokaal, er wordt niets van andere sites geladen.
+- Printtijden en maten staan op twee plekken: `README.md` en `index.html`.
+
 ## Stand van zaken (24 december 2026)
 
 - Het verfijnde model (stap 9) is de huidige versie. Er is nog niets geprint.
