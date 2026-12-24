@@ -1,6 +1,6 @@
 from stages import *; import os
 os.makedirs('f',exist_ok=True)
-for i in (7,):
+for i in (8,):
     s=get(i)
     for k in range(72):
         p=f'f/s{i}_{k:03d}.jpg'

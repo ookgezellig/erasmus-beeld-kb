@@ -15,7 +15,7 @@
 
 - Prusa CORE One+, nozzle 0,4 mm, PLA, laagdikte 0,20 mm, 15% vulling, organische supports, brim van 3 mm.
 - Een print moet in hoogstens ongeveer 2,5 uur klaar zijn: het printlab is open van 13.00 tot 16.00 uur.
-- Tekst, datum, hoogte en schaal staan bovenin `scripts/3-printbestanden/print.py`.
+- Tekst, datum, hoogte en schaal staan bovenin `scripts/4-printbestanden/print.py`.
 
 ## Indeling
 

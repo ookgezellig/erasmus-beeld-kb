@@ -10,7 +10,8 @@ P='/home/claude/cad-8fc1/project/'
 open(P+'erasmus_vorm.part.txt','w').write(f'''partdown 2
 // Standbeeld van Desiderius Erasmus door Louis Royer, 1837, KB nationale bibliotheek, Den Haag.
 // Vorm berekend uit 21 foto's en een video van Olaf Janssen, 24 december 2026 (fotogrammetrie).
-// Fijn relief (ogen, mond, haar, bont, plooien, maaswerk) afgeleid uit licht en schaduw in dezelfde foto's.
+// Fijn relief (ogen, mond, haarlokken, kraag, manchetten) afgeleid of overgetrokken uit dezelfde foto's.
+// Zuil, boek, bontzoom en naden van de muts zijn strak nagetekend en op de scan gepast.
 part "Erasmus vorm" {{
   material "Sandstone" (density: 2250 kg/m3)
   color "#cdb592"

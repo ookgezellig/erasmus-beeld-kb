@@ -14,6 +14,8 @@ def get(i):
     if i==5: return Sc([(load('stadium-3-ruwe-scan/ruw_beeld.stl'),SAND,1)]+plinths())
     if i==6: return Sc([(load('stadium-4-opgeschoond/beeld_200mm.stl'),SAND,1)]+plinths())
     if i==7: return Sc([(load('stadium-6-gezicht-af/beeld_200mm_hoge_resolutie.stl'),SAND,1)]+plinths())
+GET0=get
+def get(i): return Sc([(load('stadium-10-verfijnd/beeld_200mm_verfijnd.stl'),SAND,1)]+plinths()) if i==8 else GET0(i)
 def shot(s,az,**k):
     k={**dict(c=(0,0,101),span=230,W=600,H=900),**k}
     return pts(*s,az,r=2,**{q:v for q,v in k.items() if q not in("ao","ss")}) if isinstance(s,tuple) else rend(s,az,**k)

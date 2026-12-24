@@ -4,19 +4,17 @@ Een 3D-model van het standbeeld van Desiderius Erasmus in de [KB, nationale bibl
 
 Het beeld is gemaakt door Louis Royer (1793-1868) en dateert uit 1837. Het model is op één dag gemaakt, op 24 december 2026, door [Olaf Janssen](https://commons.wikimedia.org/wiki/User:OlafJanssen) (KB) samen met Claude, in **Claude 3D Builds**. Deze repo bevat het resultaat én het verslag van hoe het tot stand kwam, met de omwegen erbij.
 
-![Het beeld in acht stappen, van schets tot eindversie](beelden/evolutie-van-het-beeld.gif)
+![Het beeld in negen stappen, van schets tot verfijnde versie](beelden/evolutie-van-het-beeld.gif)
 
 ▶ [Dezelfde evolutie als video, met uitleg per stap](beelden/evolutie-van-het-beeld.mp4)
-
-> **Stand van 24 december 2026:** het beeld en de printbestanden worden nog verfijnd. De cijfers en beelden hieronder horen bij de huidige versie.
 
 ## Meteen printen
 
 | Bestand | Hoogte | Printtijd | Filament |
 |---|---|---|---|
-| [Buste](3d-modellen/printen/erasmus-buste.stl) | 9,8 cm | 2 u 20 | 57 g |
-| [Heel beeld](3d-modellen/printen/erasmus-heel-beeld.stl) | 12,1 cm | 2 u 14 | 44 g |
-| [Heel beeld met KB-schildje](3d-modellen/printen/erasmus-heel-beeld-kb-schildje.stl) | 12,1 cm | 2 u 16 | 44 g |
+| [Buste](3d-modellen/printen/erasmus-buste.stl) | 9,9 cm | 2 u 13 | 56 g |
+| [Heel beeld](3d-modellen/printen/erasmus-heel-beeld.stl) | 12,2 cm | 2 u 07 | 42 g |
+| [Heel beeld met KB-schildje](3d-modellen/printen/erasmus-heel-beeld-kb-schildje.stl) | 12,2 cm | 2 u 09 | 43 g |
 
 De maten zijn zo gekozen dat een print binnen een middag in een makerspace past. De tijden zijn berekend in PrusaSlicer voor een Prusa CORE One met een nozzle van 0,4 mm, zonder opwarmen.
 
@@ -31,15 +29,15 @@ De maten zijn zo gekozen dat een print binnen een middag in een makerspace past.
 | Bestand | Waarvoor |
 |---|---|
 | [erasmus-licht.glb](3d-modellen/bekijken/erasmus-licht.glb) (8 MB) | Snel bekijken, bijvoorbeeld in de 3D-viewer van Windows, op een telefoon of op een website |
-| [erasmus-hoge-resolutie.glb](3d-modellen/bekijken/erasmus-hoge-resolutie.glb) (57 MB) | Alle details, 3,2 miljoen driehoekjes. Te openen in bijvoorbeeld [Blender](https://www.blender.org/) (gratis) |
+| [erasmus-hoge-resolutie.glb](3d-modellen/bekijken/erasmus-hoge-resolutie.glb) (69 MB) | Alle details, 3,8 miljoen driehoekjes. Te openen in bijvoorbeeld [Blender](https://www.blender.org/) (gratis) |
 | [erasmus-hoge-resolutie-200mm.stl](3d-modellen/bekijken/erasmus-hoge-resolutie-200mm.stl) (63 MB) | Basis voor een eigen, grotere print: 20 cm hoog, zonder logo en zonder tekst |
-| [stadia/](3d-modellen/stadia) | De acht tussenstappen uit de animatie hierboven |
+| [stadia/](3d-modellen/stadia) | De negen tussenstappen uit de animatie hierboven |
 
-GitHub toont kleinere STL-bestanden als draaibaar model in de browser. Probeer het met de [buste](3d-modellen/printen/erasmus-buste.stl).
+GitHub toont kleinere STL-bestanden als draaibaar model in de browser. Probeer het met [deze lichtere versie](3d-modellen/stadia/9-verfijnde-versie.stl).
 
-<img src="beelden/eindversie-draaiend.gif" width="380" alt="De eindversie van het hele beeld, draaiend">
+<img src="beelden/eindversie-draaiend.gif" width="380" alt="Het hele beeld, draaiend">
 
-▶ [Eindversie als video](beelden/eindversie-draaiend.mp4)
+▶ [Het draaiende beeld als video](beelden/eindversie-draaiend.mp4)
 
 ---
 
@@ -47,7 +45,7 @@ GitHub toont kleinere STL-bestanden als draaibaar model in de browser. Probeer h
 
 Alles is gedaan in een gesprek met Claude. Olaf vroeg, fotografeerde en beoordeelde, Claude modelleerde en rekende. Claude 3D Builds toonde het model tijdens het werk naast het gesprek, zodat steeds te zien was wat er veranderde.
 
-![De acht stappen naast elkaar](beelden/evolutie-overzicht.jpg)
+![De negen stappen naast elkaar](beelden/evolutie-overzicht.jpg)
 
 ## 1. Schets
 
@@ -98,11 +96,27 @@ Twee dingen brachten de details terug:
 
 ![Het gezicht op de foto's (boven) en in twee rondes van het model](beelden/werkbeelden/08-gezicht-boetseren.jpg)
 
-Hetzelfde hoofd als hierboven, na deze stap:
+## 9. Verfijning
 
-![Het hoofd van acht kanten in de eindversie](beelden/hoofd-na.jpg)
+Op de vraag wat Claude er zelf van vond, kwam een eerlijk rapport: een 8,5 voor de vorm, een 7 voor het gezicht en een 6,5 voor de details. Vlekken in het steen waren als hobbels in de mantel beland, en de zuil en het boek waren te zacht. Daarop volgde nog een ronde, waarin elk onderdeel naast de foto's werd gelegd.
 
-## 9. Printbestanden
+Links de foto, midden de vorige versie, rechts het resultaat:
+
+![Boek en zuil: foto, vorige versie en verfijnde versie](beelden/werkbeelden/13-voor-en-na-boek-en-zuil.jpg)
+
+- **Mantel en rug:** de vlekkerige hobbels zijn weg, de echte plooien gebleven ([vergelijking](beelden/werkbeelden/17-voor-en-na-mantel-en-rug.jpg))
+- **Zuil:** één gotisch paneel is overgetrokken van de foto's en rondom de achthoek herhaald
+- **Boek:** vlakke kaften, bladzijden en een sluiting
+- **Bont:** een gevlochten rand langs de zoom, en streken in kraag en manchetten ([vergelijking](beelden/werkbeelden/14-voor-en-na-bont.jpg))
+- **Hoofd:** losse haarlokken, en een baret met strakke naden ([vergelijking](beelden/werkbeelden/16-voor-en-na-hoofd.jpg))
+
+Hetzelfde hoofd als bij stap 7, na de laatste ronde:
+
+![Het hoofd van acht kanten in de verfijnde versie](beelden/hoofd-na.jpg)
+
+Niet alles is gelukt. Het kwastje aan de gordel is nog rommelig, de rechterhand heeft geen nagels, en het bont van de kraag is grover dan in het echt.
+
+## 10. Printbestanden
 
 Een beeld van 2,30 meter verkleinen tot 12 centimeter gaat niet vanzelf goed. Voor de prints is daarom een aparte versie gemaakt:
 
@@ -119,10 +133,10 @@ Achterop staat wie het is, wie het maakte, waar het echte beeld te zien is en wa
 
 Het model is een goede benadering, geen wetenschappelijke scan.
 
-- **Berekend uit de foto's en video:** de houding, de verhoudingen en de grote vormen, rondom
-- **Afgeleid uit licht en schaduw:** het fijne reliëf. Een vlek in het steen kan daardoor hier en daar als hobbeltje zijn meegekomen, vooral op de donkere achterkant
-- **Met de hand gevormd:** ogen, mond en neusgaten, en de naden en het knoopje van de baret
-- **Gespiegeld:** een deel van het haar en de kraag links achter, waar bruikbare beelden ontbraken
+- **Berekend uit de foto's en video:** de houding, de verhoudingen, de handen en de grote vormen en plooien, rondom
+- **Afgeleid uit licht en schaduw:** de fijne plooien, de strengen van de gordel en de streken in het bont
+- **Overgetrokken van foto's of met de hand gevormd:** ogen, mond en neusgaten, de haarlokken, en de naden van de baret
+- **Gemodelleerd:** de zuil (één paneel, acht keer herhaald, want de kant tegen de mantel is niet te zien), de details van het boek, het vlechtpatroon van de bontrand en het haar links achter
 - **Geschat:** de absolute hoogte van 2,30 meter
 
 ## Wat we ervan leerden
@@ -143,7 +157,7 @@ Het Rijksmuseum heeft een [voorstudie van Royer](https://www.rijksmuseum.nl/nl/c
 3d-modellen/
   printen/        drie STL-bestanden, klaar voor de slicer
   bekijken/       GLB en een fijne STL van het hele beeld
-  stadia/         de acht tussenstappen als STL en PLY
+  stadia/         de negen tussenstappen als STL en PLY
 beelden/          animaties en vergelijkingen
   werkbeelden/    beelden die tijdens het rekenen ontstonden
 delen/            losse beelden voor intranet en dergelijke
