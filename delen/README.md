@@ -17,6 +17,6 @@ Losse beelden voor bijvoorbeeld het intranet. Stand van 24 december 2026.
 
 > **Erasmus in 3D**
 >
-> Je kent hem vast: het stenen beeld van Erasmus bij ons in de KB, in 1837 gemaakt door Louis Royer. Met 22 foto's, een video van anderhalve minuut en Claude, een AI-assistent, heb ik er een 3D-model van gemaakt. Op de beelden zie je hoe hij in negen stappen ontstond, van een pop van bollen en buizen tot een beeld met plooien, bontkraag en baret. Binnenkort wil ik hem 3D-printen, als beeldje en als buste. De bestanden komen straks vrij beschikbaar, zodat iedereen zijn eigen Erasmus kan printen.
+> Je kent hem vast: het stenen beeld van Erasmus bij ons in de KB, in 1837 gemaakt door Louis Royer. Met 22 foto's, een video van anderhalve minuut en Claude, een AI-assistent, heb ik er een 3D-model van gemaakt. Op de beelden zie je hoe hij in negen stappen ontstond, van een pop van bollen en buizen tot een beeld met plooien, bontkraag en baret. Binnenkort wil ik hem 3D-printen, als beeldje en als buste. De bestanden en het hele bouwverhaal staan op [GitHub](https://github.com/ookgezellig/erasmus-beeld-kb), zodat iedereen zijn eigen Erasmus kan printen.
 
 Naamsvermelding: Olaf Janssen / KB, nationale bibliotheek, CC BY-SA 4.0.

@@ -1,6 +1,6 @@
 # Erasmus in 3D
 
-3D-model van het standbeeld van Erasmus (Louis Royer, 1837) in de KB, met printbestanden en een verslag van het maakproces. Eigenaar: Olaf Janssen (GitHub: ookgezellig).
+3D-model van het standbeeld van Erasmus (Louis Royer, 1837) in de KB, met printbestanden en een bouwverhaal. Eigenaar: Olaf Janssen (GitHub: ookgezellig).
 
 ## Afspraken
 
@@ -9,7 +9,21 @@
 - Licentie is CC BY-SA 4.0. Foto's van Commons en het KB-logo houden hun eigen maker en voorwaarden: werk `BRONNEN.md` bij als er bronmateriaal bij komt.
 - Wees eerlijk over wat gemeten, afgeleid, met de hand gevormd of geschat is. De hoogte van 2,30 m is een schatting.
 - Geen herkenbare personen in foto's of video's. Haal locatiegegevens en geluid uit eigen opnamen.
-- GitHub weigert bestanden boven 100 MB. Houd STL-bestanden om te bekijken onder 10 MB, dan toont GitHub ze als draaibaar model.
+- GitHub weigert bestanden boven 100 MB. STL's onder 10 MB toont GitHub als draaibaar model; daarom zijn de bestanden in `stadia` klein gehouden. De printbestanden zijn groter, dat is bewust.
+
+## Documenten
+
+- `README.md`: de voordeur. Kort: wat is het, printen, bekijken, waar staat wat.
+- `BOUWVERHAAL.md`: het hele verhaal in elf stappen, met schetsen, tussenbeelden en bouwtekeningen. Nieuwe rondes komen hier als extra stap bij.
+- `BRONNEN.md`: makers en licenties. `delen/README.md`: voorbeeldtekst voor intranet.
+- Verandert het model, werk dan ook bij: de tabel met printtijden in `README.md`, de beelden in `beelden` en `delen`, en de bouwtekeningen.
+
+## Stand van zaken (24 december 2026)
+
+- Het verfijnde model (stap 9) is de huidige versie. Er is nog niets geprint.
+- Nog te doen: de echte hoogte meten en verwerken, een foto van de eerste print toevoegen, eventueel een animatie waarin Erasmus tot leven komt.
+- Zwakke plekken: kwastje aan de gordel, rechterhand zonder nagels, bont van de kraag te grof.
+- Het model staat ook in Claude 3D Builds, met één maat (`height`) die alles meeschaalt. De fijnste versie (192 MB) is te groot voor GitHub; `3d-modellen/bekijken/erasmus-hoge-resolutie.glb` heeft dezelfde details.
 
 ## Printen
 
@@ -20,6 +34,6 @@
 ## Indeling
 
 - `3d-modellen/printen`: klaar voor de slicer. `bekijken`: GLB en fijne STL. `stadia`: tussenstappen.
-- `beelden`: animaties en vergelijkingen voor het verslag. `delen`: selectie voor intranet en dergelijke.
+- `beelden`: animaties en vergelijkingen. `beelden/werkbeelden`: schetsen en tussenbeelden, genummerd op volgorde van toevoegen. `beelden/bouwtekeningen`: gemaakt met `scripts/5-renders/tekening.py`. `delen`: selectie voor intranet en dergelijke.
 - `bronmateriaal`: foto's en video. `scripts`: werkscripts, ter inzage.
 - Assen: X naar links van Erasmus, voorkant naar -Y, Z omhoog. STL's zijn in millimeters, GLB's in meters.

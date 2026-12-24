@@ -8,7 +8,7 @@ De code die tijdens het maken is geschreven, ter inzage. Het zijn werkscripts en
 | `2-relief-en-gezicht` | Fijn reliëf uit licht en schaduw, en het vormen van ogen, mond en baret |
 | `3-verfijning` | Mantel en rug ontdoen van vlekken, en bont, boek, zuil, baret en haar uitwerken |
 | `4-printbestanden` | De drie STL-bestanden met tekst en logo, en het slicerprofiel |
-| `5-renders` | De afbeeldingen, GIF's en video's |
+| `5-renders` | De afbeeldingen, GIF's en video's, en de maattekeningen (`tekening.py`) |
 
 ## Tekst of datum op de print wijzigen
 

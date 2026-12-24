@@ -10,7 +10,7 @@ Desiderius Erasmus, Louis Royer (1793-1868), 1837. KB, nationale bibliotheek, De
 |---|---|---|
 | [22 foto's](bronmateriaal/fotos-olaf-janssen), 24 december 2026 | Olaf Janssen | CC BY-SA 4.0 |
 | [Video](bronmateriaal/video/rondje-om-erasmus.mp4), 24 december 2026. Verkleind en zonder geluid | Olaf Janssen | CC BY-SA 4.0 |
-| 3D-modellen, animaties, werkbeelden en verslag | Olaf Janssen, gemaakt met Claude | CC BY-SA 4.0 |
+| 3D-modellen, animaties, bouwtekeningen, werkbeelden en verslag | Olaf Janssen, gemaakt met Claude | CC BY-SA 4.0 |
 
 ## Foto's van Wikimedia Commons
 
@@ -21,7 +21,7 @@ Gebruikt voor de stappen 2 en 3. In deze repo staan verkleinde kopieën.
 | [Wikimedia Nederland Nieuwjaarsborrel 2014 in het Nationaal Archief (21).JPG](https://commons.wikimedia.org/wiki/File:Wikimedia_Nederland_Nieuwjaarsborrel_2014_in_het_Nationaal_Archief_(21).JPG) | S.J. de Waard | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [ErasmusTheHague.jpg](https://commons.wikimedia.org/wiki/File:ErasmusTheHague.jpg) | [Vysotsky](https://commons.wikimedia.org/wiki/User:Vysotsky) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 
-Het model van stap 3 (`3d-modellen/stadia/3-naar-commons-fotos.stl`) is een bewerking van de foto van S.J. de Waard. Vermeld bij hergebruik van dat bestand ook zijn naam. De eindversie is opnieuw berekend uit het eigen materiaal.
+Het model van stap 3 (`3d-modellen/stadia/3-naar-commons-fotos.stl`) is een bewerking van de foto van S.J. de Waard. Dezelfde foto is te zien in de werkbeelden 20, 21 en 22 (`beelden/werkbeelden`). Vermeld bij hergebruik van dat model of die werkbeelden ook zijn naam, onder CC BY-SA. De eindversie is opnieuw berekend uit het eigen materiaal.
 
 Alleen bekeken om de hoogte te schatten, niet opgenomen: [Women Tech Storm 2018 - 3.jpg](https://commons.wikimedia.org/wiki/File:Women_Tech_Storm_2018_-_3.jpg), [Michelle Boon](https://commons.wikimedia.org/wiki/User:Michelle_Boon), CC BY-SA 4.0.
 
