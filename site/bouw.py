@@ -4,7 +4,7 @@ from PIL import Image
 W = pathlib.Path(__file__).resolve().parent.parent
 REPO = 'https://github.com/ookgezellig/erasmus-beeld-kb/'
 t = (W/'BOUWVERHAAL.md').read_text(encoding='utf-8')
-t = re.sub(r'\*\*Inhoud\*\*.*?(?=^## 1\.)', '', t, flags=re.S | re.M)
+t = re.sub(r'\*\*Inhoud\*\*.*?(?=^## )', '', t, flags=re.S | re.M)
 slug = lambda k, _=None: re.sub(r'[^\w\- ]', '', re.sub('<.*?>', '', k).lower()).replace(' ', '-')
 h = markdown.markdown(t, extensions=['tables', 'toc'], extension_configs={'toc': {'slugify': slug}})
 def plaat(m):
@@ -14,7 +14,8 @@ h = re.sub(r'<p><img alt="(?P<alt>[^"]*)" src="(?P<src>[^"]*)" ?/?></p>', plaat,
 h = h.replace('<table>', '<div class="rol"><table>').replace('</table>', '</table></div>')
 h = h.replace('href="bronmateriaal/fotos-olaf-janssen"', f'href="{REPO}tree/main/bronmateriaal/fotos-olaf-janssen"').replace('href="BRONNEN.md"', f'href="{REPO}blob/main/BRONNEN.md"')
 koppen = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', h)
-nav = '<ol>' + ''.join(f'<li><a href="#{i}">{re.sub(r"^[0-9]+[.] ", "", k)}</a></li>' for i, k in koppen if k[0].isdigit()) + '</ol>' + ''.join(f'<p style="margin:.6em 0"><a href="#{i}">{k}</a></p>' for i, k in koppen if not k[0].isdigit())
+los = lambda l: ''.join(f'<p style="margin:.6em 0"><a href="#{i}">{k}</a></p>' for i, k in l); eerste = next(n for n, (_, k) in enumerate(koppen) if k[0].isdigit())
+nav = los(koppen[:eerste]) + '<ol>' + ''.join(f'<li><a href="#{i}">{re.sub(r"^[0-9]+[.] ", "", k)}</a></li>' for i, k in koppen if k[0].isdigit()) + '</ol>' + los([x for x in koppen[eerste:] if not x[1][0].isdigit()])
 (W/'bouwverhaal.html').write_text(f'''<!DOCTYPE html>
 <html lang="nl">
 <!-- Gemaakt met site/bouw.py uit BOUWVERHAAL.md. Pas dat bestand aan, niet dit. -->

@@ -23,10 +23,12 @@
 - https://ookgezellig.github.io/erasmus-beeld-kb/ (GitHub Pages, branch `main`, map `/`). Een push naar `main` zet de site live.
 - `index.html` is met de hand gemaakt. `bouwverhaal.html` komt uit `BOUWVERHAAL.md`: draai na een wijziging `python site/bouw.py`.
 - `site/`: stijl, lettertypen, model-viewer en een licht 3D-model (`erasmus.glb`, gemaakt met `scripts/5-renders/glbklein.py`). Alles staat lokaal, er wordt niets van andere sites geladen.
+- Drieluik (voorstudie, model, foto): `site/drieluik.js`, beelden uit `scripts/5-renders/drieluik.py`. Naar het voorbeeld van Olafs fonteinproject.
 - Printtijden en maten staan op twee plekken: `README.md` en `index.html`.
 
-## Stand van zaken (24 december 2026)
+## Stand van zaken (29 december 2026)
 
+- De voorstudie van Royer (Rijksmuseum, RP-T-2023-168) is toegevoegd als "Vooraf". Hij is **niet** gebruikt voor het model: zeg dat er steeds bij. Waarom de zuil erbij kwam, is een gok.
 - Het verfijnde model (stap 9) is de huidige versie. Er is nog niets geprint.
 - Nog te doen: de echte hoogte meten en verwerken, een foto van de eerste print toevoegen, eventueel een animatie waarin Erasmus tot leven komt.
 - Zwakke plekken: kwastje aan de gordel, rechterhand zonder nagels, bont van de kraag te grof.
@@ -42,5 +44,5 @@
 
 - `3d-modellen/printen`: klaar voor de slicer. `bekijken`: GLB en fijne STL. `stadia`: tussenstappen.
 - `beelden`: animaties en vergelijkingen. `beelden/werkbeelden`: schetsen en tussenbeelden, genummerd op volgorde van toevoegen. `beelden/bouwtekeningen`: gemaakt met `scripts/5-renders/tekening.py`. `delen`: selectie voor intranet en dergelijke.
-- `bronmateriaal`: foto's en video. `scripts`: werkscripts, ter inzage.
+- `bronmateriaal`: foto's, video en de scan van de voorstudie. `scripts`: werkscripts, ter inzage.
 - Assen: X naar links van Erasmus, voorkant naar -Y, Z omhoog. STL's zijn in millimeters, GLB's in meters.

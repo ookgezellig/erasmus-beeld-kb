@@ -49,9 +49,15 @@ Het begon als een pop van bollen en buizen, op basis van foto's van Wikimedia Co
 
 Het model is een goede benadering, geen wetenschappelijke scan. De grote vormen zijn berekend uit de foto's en de video. Fijne details zoals de ogen, het haar en de zuil zijn overgetrokken of nagetekend. De hoogte van 2,30 meter is een schatting. [Wat precies gemeten is en wat niet](BOUWVERHAAL.md#wat-is-gemeten-en-wat-niet) staat ook in het bouwverhaal.
 
+## De voorstudie
+
+[![Links de voorstudie, midden het 3D-model, rechts de tekening over het model](beelden/voorstudie-model-en-samen.jpg)](BOUWVERHAAL.md#vooraf-de-voorstudie-van-louis-royer)
+
+Het Rijksmuseum bewaart een [voorstudie van Louis Royer](https://id.rijksmuseum.nl/200844253) uit ongeveer 1837. De tekening is niet gebruikt voor het 3D-model, maar valt er bijna lijn op lijn overheen. Op [de website](https://ookgezellig.github.io/erasmus-beeld-kb/#voorstudie) kun je de tekening, het model en een foto over elkaar schuiven.
+
 ## Over het jaartal
 
-Het Rijksmuseum heeft een [voorstudie van Royer](https://www.rijksmuseum.nl/nl/collectie/object/Voorstudie-voor-een-standbeeld-van-Erasmus--1dfb9b76ac1ab408fdf60a13945622a4) en dateert het KB-beeld op 1837. Ook de site [Standbeelden van Van der Krogt](https://standbeelden.vanderkrogt.net/object.php?record=ZH15cr) noemt dat jaar. Eén andere bron noemt 1832. We houden 1837 aan.
+Het Rijksmuseum heeft een [voorstudie van Royer](https://www.rijksmuseum.nl/nl/collectie/object/Voorstudie-voor-een-standbeeld-van-Erasmus--1dfb9b76ac1ab408fdf60a13945622a4) (objectnummer RP-T-2023-168) en dateert het KB-beeld op 1837. Ook de site [Standbeelden van Van der Krogt](https://standbeelden.vanderkrogt.net/object.php?record=ZH15cr) noemt dat jaar. Eén andere bron noemt 1832. We houden 1837 aan.
 
 ## Wat staat waar
 

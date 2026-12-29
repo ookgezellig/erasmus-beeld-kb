@@ -10,6 +10,8 @@ Op 24 december 2026 vroeg [Olaf Janssen](https://commons.wikimedia.org/wiki/User
 
 **Inhoud**
 
+[Vooraf: de voorstudie van Louis Royer](#vooraf-de-voorstudie-van-louis-royer)
+
 1. [Schets](#1-schets)
 2. [Eerste CAD-model](#2-eerste-cad-model)
 3. [Geboetseerd naar een foto](#3-geboetseerd-naar-een-foto)
@@ -23,6 +25,27 @@ Op 24 december 2026 vroeg [Olaf Janssen](https://commons.wikimedia.org/wiki/User
 11. [Printbestanden](#11-printbestanden)
 
 Tot slot: [wat is gemeten en wat niet](#wat-is-gemeten-en-wat-niet) en [wat we ervan leerden](#wat-we-ervan-leerden).
+
+## Vooraf: de voorstudie van Louis Royer
+
+Het echte beeld begon niet in steen, maar op papier. Het Rijksmuseum bewaart een [kleine tekening van Louis Royer](https://id.rijksmuseum.nl/200844253) van ongeveer 11 bij 15,5 centimeter, in potlood en rood krijt. Het museum dateert hem rond 1837 en noemt hem een voorstudie voor het beeld dat nu in de KB staat.
+
+![Links de voorstudie, midden het 3D-model recht van voren, rechts de tekening over het model](beelden/voorstudie-model-en-samen.jpg)
+
+De tekening is voor dit project **niet gebruikt**. We kwamen hem pas tegen toen het 3D-model al klaar was. Juist dat maakt de vergelijking leuk. In de rechterafbeelding is de tekening alleen verkleind en verschoven, tot baret en voeten op dezelfde hoogte stonden. Vervormd is er niets.
+
+**Wat hetzelfde bleef.** De houding, de baret, de schouders, de rechterhand voor de borst en de schuine zoom van de mantel vallen bijna lijn op lijn samen. Royer wist al vroeg wat hij wilde.
+
+**Wat veranderde.**
+
+- **De linkerarm** hangt op de tekening omlaag. In steen rust de hand op een boek, dat op een gotische zuil staat.
+- **Achter zijn rechterbeen** tekende Royer iets dat op een stapel boeken lijkt. In het beeld is die verdwenen.
+- **De mantel** hangt op de tekening open, met twee lange banen aan de voorkant. Het beeld heeft een brede bontkraag en een gordel met een kwastje.
+- **De sokkel** is op de tekening hoger, met een geprofileerde rand.
+
+Waarom Royer de zuil toevoegde, weten we niet. Het kan een praktische reden hebben: een stenen arm die vrij omlaag hangt, is kwetsbaar. Dat is onze gok, geen vaststaand feit.
+
+Op [de website](https://ookgezellig.github.io/erasmus-beeld-kb/#voorstudie) kun je de voorstudie, het 3D-model en een foto over elkaar schuiven.
 
 ## 1. Schets
 
@@ -212,6 +235,8 @@ Het model is een goede benadering, geen wetenschappelijke scan.
 | **Overgetrokken of met de hand gevormd** | Ogen, mond en neusgaten, de haarlokken, en de naden van de baret |
 | **Gemodelleerd** | De zuil (één paneel, acht keer herhaald, want de kant tegen de mantel is niet te zien), de details van het boek, het vlechtpatroon van de bontrand en het haar links achter |
 | **Geschat** | De absolute hoogte van 2,30 meter |
+
+**Een controle achteraf.** Voor de vergelijking op de website is berekend waar de fotograaf van [deze foto uit 2014](https://commons.wikimedia.org/wiki/File:Wikimedia_Nederland_Nieuwjaarsborrel_2014_in_het_Nationaal_Archief_(21).JPG) stond. Vanaf die plek bekeken valt de omtrek van het model voor 97% samen met die op de foto. Voor de eindversie is die foto niet gebruikt, dus dit is een onafhankelijke controle van de vorm. Over de hoogte in meters zegt hij niets.
 
 ## Wat we ervan leerden
 
