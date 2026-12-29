@@ -9,7 +9,12 @@ slug = lambda k, _=None: re.sub(r'[^\w\- ]', '', re.sub('<.*?>', '', k).lower())
 h = markdown.markdown(t, extensions=['tables', 'toc'], extension_configs={'toc': {'slugify': slug}})
 def plaat(m):
     alt, src = m['alt'], m['src']; b, hh = Image.open(W/src).size
-    return f'<figure><a href="{src}"><img loading="lazy" src="{src}" width="{b}" height="{hh}" alt="{alt}"></a><figcaption>{alt}</figcaption></figure>'
+    staand = ' class="staand"' if hh > b * 1.2 else ''; return f'<figure{staand}><a href="{src}"><img loading="lazy" src="{src}" width="{b}" height="{hh}" alt="{alt}"></a><figcaption>{alt}</figcaption></figure>'
+# een plaatje dat naar een video linkt, wordt op de site een speler
+def film(m):
+    b, hh = Image.open(W/m['src']).size
+    return f'<figure><video controls muted playsinline preload="none" poster="{m["src"]}" width="{b}" height="{hh}" aria-label="{m["alt"]}"><source src="{m["mp4"]}" type="video/mp4"></video><figcaption>{m["alt"]}</figcaption></figure>'
+h = re.sub(r'<p><a href="(?P<mp4>[^"]*[.]mp4)"><img alt="(?P<alt>[^"]*)" src="(?P<src>[^"]*)" ?/?></a></p>', film, h)
 h = re.sub(r'<p><img alt="(?P<alt>[^"]*)" src="(?P<src>[^"]*)" ?/?></p>', plaat, h)
 h = h.replace('<table>', '<div class="rol"><table>').replace('</table>', '</table></div>')
 h = h.replace('href="bronmateriaal/fotos-olaf-janssen"', f'href="{REPO}tree/main/bronmateriaal/fotos-olaf-janssen"').replace('href="BRONNEN.md"', f'href="{REPO}blob/main/BRONNEN.md"')
@@ -48,6 +53,6 @@ d = datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Amsterdam')).date(); MAAND =
 voet = (W/'site/voet.html').read_text(encoding='utf-8').strip().replace('DATUM', f'<time datetime="{d}">{d.day} {MAAND[d.month-1]} {d.year}</time>')
 for naam in ('index.html', 'bouwverhaal.html'):
     p = W/naam; s = p.read_text(encoding='utf-8')
-    s = re.sub(r'"(site/(?:stijl[.]css|drieluik[.]js))(?:[?]v=\w+)?"', lambda m: f'"{m[1]}?v={hashlib.sha1((W/m[1]).read_bytes()).hexdigest()[:8]}"', s)
+    s = re.sub(r'"(site/(?:stijl[.]css|vierluik[.]js))(?:[?]v=\w+)?"', lambda m: f'"{m[1]}?v={hashlib.sha1((W/m[1]).read_bytes()).hexdigest()[:8]}"', s)
     s, n = re.subn(r'<footer.*?</footer>', lambda m: voet, s, flags=re.S); assert n == 1, naam
     p.write_text(s, encoding='utf-8')

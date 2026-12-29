@@ -23,6 +23,7 @@ Op 24 december 2026 vroeg [Olaf Janssen](https://commons.wikimedia.org/wiki/User
 9. [Verfijning](#9-verfijning)
 10. [Bouwtekeningen](#10-bouwtekeningen)
 11. [Printbestanden](#11-printbestanden)
+12. [De eerste print](#12-de-eerste-print)
 
 Tot slot: [wat is gemeten en wat niet](#wat-is-gemeten-en-wat-niet) en [wat we ervan leerden](#wat-we-ervan-leerden).
 
@@ -45,7 +46,7 @@ De tekening is voor dit project **niet gebruikt**. We kwamen hem pas tegen toen 
 
 Waarom Royer de zuil toevoegde, weten we niet. Het kan een praktische reden hebben: een stenen arm die vrij omlaag hangt, is kwetsbaar. Dat is onze gok, geen vaststaand feit.
 
-Op [de website](https://ookgezellig.github.io/erasmus-beeld-kb/#voorstudie) kun je de voorstudie, het 3D-model en een foto over elkaar schuiven.
+Op [de website](https://ookgezellig.github.io/erasmus-beeld-kb/#voorstudie) kun je de voorstudie, een foto, het 3D-model en de 3D-print over elkaar schuiven.
 
 ## 1. Schets
 
@@ -222,7 +223,36 @@ Achterop staat wie het is, wie het maakte, waar het echte beeld te zien is en wa
 
 ![Het hele beeld met KB-schildje, van voren en van achteren](beelden/kb-schildje-voor-en-achter.jpg)
 
-Op het moment van schrijven is er nog niets geprint. Dat hoofdstuk volgt.
+## 12. De eerste print
+
+Op 29 december 2026, vijf dagen na de eerste schets, stond Erasmus op tafel. Peter Boel, collega bij de KB, had het bestand [erasmus-heel-beeld.stl](3d-modellen/printen/erasmus-heel-beeld.stl) geprint.
+
+![Het beeldje, klaar: een witte Erasmus op een zwarte sokkel. Print en foto: Peter Boel, KB nationale bibliotheek, 29 december 2026](bronmateriaal/print-peter-boel/02-het-beeldje-klaar.jpg)
+
+| | |
+|---|---|
+| **Printer** | Bambu Lab H2S, met een nozzle van 0,4 mm |
+| **Materiaal** | PETG van JAYO, wit voor het beeld en zwart voor de sokkel |
+| **Printtijd** | 2,5 uur. Berekend was 2 uur en 7 minuten, maar voor een andere printer en voor PLA |
+| **Hoogte** | Ongeveer 12 cm met sokkel. Het witte beeld is dan ruim 10 cm |
+
+PETG is een plastic dat taaier is dan het gebruikelijke PLA. Frisdrankflessen zijn van een verwant materiaal.
+
+**Laag voor laag.** In de timelapse is te zien hoe het beeldje groeit. Eerst komt de zwarte sokkel, daarna wisselt de printer naar wit.
+
+[![Timelapse van het printen, 26 seconden, zonder geluid. Peter Boel, KB nationale bibliotheek, 29 december 2026](bronmateriaal/print-peter-boel/timelapse-van-het-printen.jpg)](bronmateriaal/print-peter-boel/timelapse-van-het-printen.mp4)
+
+**Hoe we de hoogte weten.** De timelapse heeft ongeveer 609 beeldjes waarop geprint wordt, vermoedelijk één per laag. Bij lagen van 0,2 mm, de gebruikelijke dikte, is dat 12,2 cm. Dat is precies de hoogte van het bestand, inclusief sokkel. Peter noemde zelf 12 cm.
+
+**De steunen.** Een printer kan niet in de lucht printen. Onder de mouw en de kin bouwde hij daarom dikke steunen mee, die er na afloop af gaan:
+
+![Het beeldje nog op de printplaat, met de steunen eraan. Print en foto: Peter Boel, KB nationale bibliotheek, 29 december 2026](bronmateriaal/print-peter-boel/01-op-de-printplaat-met-steunen.jpg)
+
+**Wat goed ging.** De houding, de plooien, de bontrand langs de zoom, het boek en de zuil zijn op dit formaat goed te herkennen.
+
+**Wat beter kan.** Onder de mouw en bij de rechterhand zijn ruwe plekjes te zien waar de steunen zaten, en hier en daar hangt een dun draadje plastic. Het gezicht is op deze schaal klein, en in glanzend wit vallen de trekken op de foto grotendeels weg. Op de [buste](3d-modellen/printen/erasmus-buste.stl) is het gezicht veel groter. Die is nog niet geprint.
+
+**Een controle.** Ook voor deze foto is berekend waar de camera stond. De omtrek van het beeldje valt voor ongeveer 99% samen met die van het bestand. Het beeldje heeft dus de vorm die het moest krijgen.
 
 ## Wat is gemeten en wat niet
 

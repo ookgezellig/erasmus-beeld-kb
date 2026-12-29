@@ -15,24 +15,26 @@
 ## Documenten
 
 - `README.md`: de voordeur. Kort: wat is het, printen, bekijken, waar staat wat.
-- `BOUWVERHAAL.md`: het hele verhaal in elf stappen, met schetsen, tussenbeelden en bouwtekeningen. Nieuwe rondes komen hier als extra stap bij.
+- `BOUWVERHAAL.md`: het hele verhaal in twaalf stappen, met schetsen, tussenbeelden en bouwtekeningen. Nieuwe rondes komen hier als extra stap bij.
 - `BRONNEN.md`: makers en licenties. `delen/README.md`: voorbeeldtekst voor intranet.
 - Verandert het model, werk dan ook bij: de tabel met printtijden in `README.md`, de beelden in `beelden` en `delen`, en de bouwtekeningen.
 
 ## Website
 
 - https://ookgezellig.github.io/erasmus-beeld-kb/ (GitHub Pages, branch `main`, map `/`). Een push naar `main` zet de site live.
-- `index.html` is met de hand gemaakt. `bouwverhaal.html` komt uit `BOUWVERHAAL.md`: draai na een wijziging `python site/bouw.py`. Doe dat ook na een wijziging in `stijl.css` of `drieluik.js`: het script zet er een versienummer achter, anders tonen browsers een oude kopie.
+- `index.html` is met de hand gemaakt. `bouwverhaal.html` komt uit `BOUWVERHAAL.md`: draai na een wijziging `python site/bouw.py`. Doe dat ook na een wijziging in `stijl.css` of `vierluik.js`: het script zet er een versienummer achter, anders tonen browsers een oude kopie.
 - `site/`: stijl, lettertypen, model-viewer en een licht 3D-model (`erasmus.glb`, gemaakt met `scripts/5-renders/glbklein.py`). Alles staat lokaal, er wordt niets van andere sites geladen.
-- Drieluik (voorstudie, model, foto): `site/drieluik.js`, beelden uit `scripts/5-renders/drieluik.py`. Naar het voorbeeld van Olafs fonteinproject.
+- Vierluik (voorstudie, foto, model, print): `site/vierluik.js`, beelden uit `scripts/5-renders/vierluik.py`. Naar het voorbeeld van Olafs fonteinproject.
 - De voet met colofon, rechten en datum staat in `site/voet.html`. `site/bouw.py` zet hem op alle pagina's en vult de datum van vandaag in. Draai het script dus voor elke push.
 - Printtijden en maten staan op twee plekken: `README.md` en `index.html`.
 
 ## Stand van zaken (29 december 2026)
 
 - De voorstudie van Royer (Rijksmuseum, RP-T-2023-168) is toegevoegd als "Vooraf". Hij is **niet** gebruikt voor het model: zeg dat er steeds bij. Waarom de zuil erbij kwam, is een gok.
-- Het verfijnde model (stap 9) is de huidige versie. Er is nog niets geprint.
-- Nog te doen: de echte hoogte meten en verwerken, een foto van de eerste print toevoegen, eventueel een animatie waarin Erasmus tot leven komt.
+- Het verfijnde model (stap 9) is de huidige versie. Op 29 december printte Peter Boel (KB) het hele beeld: stap 12 in het bouwverhaal, stap 10 in de schuif op de site.
+- Hoogte van die print: ongeveer 12 cm met sokkel, afgeleid uit het aantal lagen. Peter noemde 12 cm; of dat met sokkel is, moet hij nog bevestigen.
+- De originelen van Peters foto's bevatten een locatie. Ze staan alleen lokaal in `3d-modellen/printen/resultaten` (in `.gitignore`). Zijn materiaal is gebruikt met toestemming, en valt niet onder CC BY-SA.
+- Nog te doen: de echte hoogte meten en verwerken, eventueel een animatie waarin Erasmus tot leven komt.
 - Zwakke plekken: kwastje aan de gordel, rechterhand zonder nagels, bont van de kraag te grof.
 - Het model staat ook in Claude 3D Builds, met één maat (`height`) die alles meeschaalt. De fijnste versie (192 MB) is te groot voor GitHub; `3d-modellen/bekijken/erasmus-hoge-resolutie.glb` heeft dezelfde details.
 

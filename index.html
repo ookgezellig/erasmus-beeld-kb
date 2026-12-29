@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232c3a34'/%3E%3Cpath d='M5 14q11-10 22 0l-3 7H8z' fill='%23dcc7a8'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="site/stijl.css?v=d7f86b4e">
+<link rel="stylesheet" href="site/stijl.css?v=da64fe8a">
 <script type="module" src="site/model-viewer.min.js"></script>
 </head>
 <body>
@@ -36,27 +36,32 @@
 <main>
 <section class="deel" id="voorstudie">
  <div class="maat">
-  <div class="kop"><h2>Van krijt naar steen</h2><p>Rond 1837 tekende Royer <a href="https://id.rijksmuseum.nl/200844253">deze voorstudie</a> voor het beeld. Die ligt nu in het Rijksmuseum. Schuif de tekening, het 3D-model en een foto over elkaar.</p></div>
-  <figure class="drieluikvak">
-   <div class="drieluikscherm">
-    <div class="drieluik" id="drieluik">
-     <img class="model" src="site/drieluik/model-12.webp" width="1200" height="1200" alt="Het 3D-model van het Erasmusbeeld">
-     <img class="links" src="site/drieluik/voorstudie.webp" width="1200" height="1200" alt="Voorstudie van Louis Royer in rood krijt en potlood: Erasmus met baret en lange mantel, de linkerarm omlaag">
-     <img class="rechts" src="site/drieluik/foto.webp" width="1200" height="1200" alt="Foto van het stenen Erasmusbeeld in de KB, met de linkerhand op een boek">
-     <span class="naam n1" aria-hidden="true">Voorstudie</span><span class="naam n2" aria-hidden="true">3D-model</span><span class="naam n3" aria-hidden="true">Foto</span>
-     <span class="streep s1"></span><span class="streep s2"></span>
-     <input type="range" min="0" max="100" value="42" aria-label="Grens tussen de voorstudie en het 3D-model">
-     <input type="range" min="0" max="100" value="60" aria-label="Grens tussen het 3D-model en de foto">
+  <div class="kop"><h2>Van krijt via steen naar PETG</h2><p>Rond 1837 tekende Royer <a href="https://id.rijksmuseum.nl/200844253">deze voorstudie</a> voor het beeld. Die ligt nu in het Rijksmuseum. Bijna twee eeuwen later staat Erasmus er ook in plastic. Schuif de tekening, een foto, het 3D-model en de print over elkaar.</p></div>
+  <figure class="vierluikvak">
+   <div>
+   <div class="vierluikscherm">
+    <div class="vierluik" id="vierluik">
+     <img class="model" src="site/vierluik/model-19.webp" width="1200" height="1200" alt="Het 3D-model van het Erasmusbeeld">
+     <img class="links" src="site/vierluik/voorstudie.webp" width="1200" height="1200" alt="Voorstudie van Louis Royer in rood krijt en potlood: Erasmus met baret en lange mantel, de linkerarm omlaag">
+     <img class="foto" src="site/vierluik/foto.webp" width="1200" height="1200" alt="Foto van het stenen Erasmusbeeld in de KB, met de linkerhand op een boek">
+     <img class="rechts" src="site/vierluik/print.webp" width="1200" height="1200" alt="Het geprinte beeldje: een witte Erasmus op een zwarte sokkel">
+     <span class="naam n1" aria-hidden="true">Voorstudie</span><span class="naam n2" aria-hidden="true">Foto</span><span class="naam n3" aria-hidden="true">3D-model</span><span class="naam n4" aria-hidden="true">3D-print</span>
+     <span class="streep s1" data-n="0"></span><span class="streep s2" data-n="1"></span><span class="streep s3" data-n="2"></span>
+     <input type="range" min="0" max="100" value="41" aria-label="Grens tussen de voorstudie en de foto">
+     <input type="range" min="0" max="100" value="49" aria-label="Grens tussen de foto en het 3D-model">
+     <input type="range" min="0" max="100" step="any" value="61.5" aria-label="Grens tussen het 3D-model en de 3D-print">
     </div>
     <button type="button" class="volknop" aria-label="Volledig scherm" title="Volledig scherm"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="uitw" d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/><path class="inw" d="M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6"/></svg></button>
+   </div>
+   <div class="kiezer" role="group" aria-label="Welk beeld wil je zien?"><button type="button">Alle vier</button><button type="button">Voorstudie</button><button type="button">Foto</button><button type="button">3D-model</button><button type="button">3D-print</button></div>
    </div>
    <figcaption>
     <h3>Wat bleef</h3>
     <p>De houding, de baret, de rechterhand voor de borst en de schuine zoom van de mantel. Die vallen bijna lijn op lijn over het beeld.</p>
     <h3>Wat veranderde</h3>
     <p>Op de tekening hangt de linkerarm omlaag. In steen rust die hand op een boek, op een gotische zuil. Achter zijn been tekende Royer iets dat op een stapel boeken lijkt. Die ontbreekt in het beeld.</p>
-    <p>De tekening is niet gebruikt voor het 3D-model. Het model draait mee met de schuif die je vasthoudt, omdat de tekenaar en de fotograaf elk op een andere plek stonden. Naast de foto en de tekening is de achtergrond aangevuld.</p>
-    <p class="bron">Tekening: <a href="https://id.rijksmuseum.nl/200844253">Louis Royer, ca. 1837, Rijksmuseum, RP-T-2023-168</a>, publiek domein. Foto: <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Nederland_Nieuwjaarsborrel_2014_in_het_Nationaal_Archief_(21).JPG">© S.J. de Waard / CC-BY-SA-4.0 (via Wikimedia Commons)</a>, bijgesneden en aangevuld.</p>
+    <p>De tekening is niet gebruikt voor het 3D-model. Het model draait mee met de schuif die je vasthoudt, omdat de tekenaar en de fotografen elk op een andere plek stonden. De achtergronden zijn aangevuld of vervangen.</p>
+    <p class="bron">Tekening: <a href="https://id.rijksmuseum.nl/200844253">Louis Royer, ca. 1837, Rijksmuseum, RP-T-2023-168</a>, publiek domein. Foto: <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Nederland_Nieuwjaarsborrel_2014_in_het_Nationaal_Archief_(21).JPG">© S.J. de Waard / CC-BY-SA-4.0 (via Wikimedia Commons)</a>, bijgesneden en aangevuld. 3D-print en foto: Peter Boel, KB nationale bibliotheek, 29 december 2026, uitgesneden.</p>
    </figcaption>
   </figure>
  </div>
@@ -64,13 +69,13 @@
 
 <section class="deel vlak">
  <div class="maat">
-  <div class="kop"><h2>Van pop naar standbeeld</h2><p>Bijna twee eeuwen later ontstond het 3D-model, op één dag en in negen stappen. Schuif erdoorheen, met Royers voorstudie als begin.</p></div>
+  <div class="kop"><h2>Van schets via pop en standbeeld naar 3D-print</h2><p>Het 3D-model ontstond op één dag, in negen stappen. Vijf dagen later kwam stap tien uit de printer. Schuif erdoorheen, met Royers voorstudie als begin.</p></div>
   <div class="stappen">
    <div class="plaat"><img id="plaat" src="site/stappen/vooraf.jpg" width="600" height="900" alt="Vooraf, de voorstudie van Royer"></div>
    <div class="uitleg">
     <div aria-live="polite"><span id="nr">Vooraf</span><h3 id="naam">De voorstudie van Royer</h3><p id="wat">Rood krijt en potlood, rond 1837. Hier begon het echte beeld. Voor het 3D-model is de tekening niet gebruikt.</p></div>
     <label for="schuif">Kies een stap</label>
-    <input id="schuif" type="range" min="0" max="9" value="0" step="1">
+    <input id="schuif" type="range" min="0" max="10" value="0" step="1">
    </div>
   </div>
  </div>
@@ -103,14 +108,28 @@
   <a href="beelden/bouwtekeningen/03-printversies-met-maten.png"><img loading="lazy" src="beelden/bouwtekeningen/03-printversies-met-maten.png" width="3780" height="1660" alt="Tekening van de drie printversies met maten"></a>
   <br>
   <div class="rol"><table>
-   <tr><th>Download (STL)</th><th>Hoogte</th><th>Printtijd</th><th>Filament</th></tr>
-   <tr><td><a href="3d-modellen/printen/erasmus-heel-beeld.stl" download>Heel beeld</a>, 26 MB</td><td>12,2 cm</td><td>2 u 07</td><td>42 g</td></tr>
-   <tr><td><a href="3d-modellen/printen/erasmus-heel-beeld-kb-schildje.stl" download>Heel beeld met KB-schildje</a>, 26 MB</td><td>12,2 cm</td><td>2 u 09</td><td>43 g</td></tr>
-   <tr><td><a href="3d-modellen/printen/erasmus-buste.stl" download>Buste</a>, 22 MB</td><td>9,9 cm</td><td>2 u 13</td><td>56 g</td></tr>
+   <tr><th>Download (STL)</th><th>Hoogte</th><th>Tijd, berekend</th><th>Filament, berekend</th><th>Echt geprint</th></tr>
+   <tr><td><a href="3d-modellen/printen/erasmus-heel-beeld.stl" download>Heel beeld</a>, 26 MB</td><td>12,2 cm</td><td>2 u 07</td><td>42 g</td><td>Ja, in 2,5 uur</td></tr>
+   <tr><td><a href="3d-modellen/printen/erasmus-heel-beeld-kb-schildje.stl" download>Heel beeld met KB-schildje</a>, 26 MB</td><td>12,2 cm</td><td>2 u 09</td><td>43 g</td><td>Nog niet</td></tr>
+   <tr><td><a href="3d-modellen/printen/erasmus-buste.stl" download>Buste</a>, 22 MB</td><td>9,9 cm</td><td>2 u 13</td><td>56 g</td><td>Nog niet</td></tr>
   </table></div>
   <br>
-  <p><strong>Instellingen:</strong> PLA, laagdikte 0,20 mm, 15% vulling, organische supports overal, brim van 3 mm. De tijden zijn berekend voor een Prusa CORE One met een nozzle van 0,4 mm.</p>
-  <p><strong>Nog niet getest:</strong> geen van de bestanden is al echt geprint. Kijk in het lagenvoorbeeld vooral naar de supports onder de kin en de mouw.</p>
+  <p><strong>Instellingen voor de berekening:</strong> PLA, laagdikte 0,20 mm, 15% vulling, organische supports overal, brim van 3 mm. De tijden gelden voor een Prusa CORE One met een nozzle van 0,4 mm, zonder opwarmen.</p>
+  <h3 style="margin:2.2rem 0 .5rem">Heel beeld: berekend en echt</h3>
+  <p>Peter Boel van de KB printte het hele beeld op 29 december 2026, op een andere printer en met ander plastic dan in de berekening. <a href="bouwverhaal.html#12-de-eerste-print">Bekijk de print en de timelapse</a>.</p>
+  <div class="rol"><table>
+   <tr><th></th><th>Berekend</th><th>Echt geprint</th></tr>
+   <tr><th scope="row">Printer</th><td>Prusa CORE One</td><td>Bambu Lab H2S</td></tr>
+   <tr><th scope="row">Nozzle</th><td>0,4 mm</td><td>0,4 mm</td></tr>
+   <tr><th scope="row">Materiaal</th><td>PLA</td><td>PETG van JAYO, wit en zwart</td></tr>
+   <tr><th scope="row">Hoogte met sokkel</th><td>12,2 cm</td><td>Ongeveer 12 cm</td></tr>
+   <tr><th scope="row">Printtijd</th><td>2 u 07</td><td>2,5 uur</td></tr>
+   <tr><th scope="row">Laagdikte</th><td>0,20 mm</td><td>Waarschijnlijk 0,20 mm, afgeleid uit de timelapse</td></tr>
+   <tr><th scope="row">Vulling</th><td>15%</td><td>Niet bekend</td></tr>
+   <tr><th scope="row">Filament</th><td>42 g</td><td>Niet bekend</td></tr>
+  </table></div>
+  <br>
+  <p>Haal de supports onder de kin en de mouw voorzichtig weg. Onder de mouw blijven anders ruwe plekjes achter.</p>
  </div>
 </section>
 
@@ -141,23 +160,24 @@
  <div>
   <h2>Colofon</h2>
   <p>Idee, foto's en video: <a href="https://commons.wikimedia.org/wiki/User:OlafJanssen">Olaf Janssen</a>. 3D-model, tekeningen en website: gemaakt met Claude en Claude 3D Builds.</p>
+  <p>3D-print, met foto's en timelapse: Peter Boel, KB nationale bibliotheek, 29 december 2026.</p>
   <p>Standbeeld en voorstudie: Louis Royer (1793-1868). De voorstudie ligt in het <a href="https://id.rijksmuseum.nl/200844253">Rijksmuseum</a>.</p>
   <p><a href="https://github.com/ookgezellig/erasmus-beeld-kb">Alle bestanden op GitHub</a></p>
  </div>
  <div>
   <h2>Auteursrechten</h2>
   <p>Je mag alles gebruiken en aanpassen, ook commercieel, met naamsvermelding en onder dezelfde licentie: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl" style="white-space:nowrap">CC BY-SA 4.0</a>.</p>
-  <p>Uitzonderingen: het standbeeld en de voorstudie zijn publiek domein. Twee foto's van Wikimedia Commons en het KB-logo hebben <a href="https://github.com/ookgezellig/erasmus-beeld-kb/blob/main/BRONNEN.md">eigen makers en voorwaarden</a>. Het logo kan ook als merk beschermd zijn.</p>
+  <p>Uitzonderingen: het standbeeld en de voorstudie zijn publiek domein. Twee foto's van Wikimedia Commons, het materiaal van Peter Boel en het KB-logo hebben <a href="https://github.com/ookgezellig/erasmus-beeld-kb/blob/main/BRONNEN.md">eigen makers en voorwaarden</a>. Het logo kan ook als merk beschermd zijn.</p>
  </div>
  <p class="datum">Laatst bijgewerkt op <time datetime="2026-12-29">29 december 2026</time></p>
 </div></footer>
 
-<script type="module" src="site/drieluik.js?v=7291d66d"></script>
+<script type="module" src="site/vierluik.js?v=e2e88c08"></script>
 <script>
-const S=[["De voorstudie van Royer","Rood krijt en potlood, rond 1837. Hier begon het echte beeld. Voor het 3D-model is de tekening niet gebruikt."],["Schets","Bollen, buizen en blokken, om de houding en de verhoudingen vast te leggen."],["Eerste model","Gebouwd uit losse CAD-vormen. Herkenbaar, maar nog een poppetje."],["Geboetseerd naar een foto","De voorkant volgt een foto van Wikimedia Commons. De achterkant is verzonnen."],["Losse meetpunten","Opnieuw begonnen met eigen foto's en een video: 44.000 punten die op meerdere beelden zijn herkend."],["Puntenwolk","1,1 miljoen punten. De kleur laat zien welke kant het oppervlak op wijst."],["Ruwe scan","Het eerste gesloten oppervlak, met gaten en ruis rond de baret."],["Opgeschoonde scan","De vorm klopt nu rondom, maar het beeld is te glad."],["Gezicht en reliëf","Ogen, mond en beitelsporen komen terug. Vlekken in het steen worden per ongeluk hobbels."],["Verfijnde versie","De vlekken zijn weg. Zuil, boek, bont, haar en baret zijn opnieuw uitgewerkt."]];
+const S=[["De voorstudie van Royer","Rood krijt en potlood, rond 1837. Hier begon het echte beeld. Voor het 3D-model is de tekening niet gebruikt."],["Schets","Bollen, buizen en blokken, om de houding en de verhoudingen vast te leggen."],["Eerste model","Gebouwd uit losse CAD-vormen. Herkenbaar, maar nog een poppetje."],["Geboetseerd naar een foto","De voorkant volgt een foto van Wikimedia Commons. De achterkant is verzonnen."],["Losse meetpunten","Opnieuw begonnen met eigen foto's en een video: 44.000 punten die op meerdere beelden zijn herkend."],["Puntenwolk","1,1 miljoen punten. De kleur laat zien welke kant het oppervlak op wijst."],["Ruwe scan","Het eerste gesloten oppervlak, met gaten en ruis rond de baret."],["Opgeschoonde scan","De vorm klopt nu rondom, maar het beeld is te glad."],["Gezicht en reliëf","Ogen, mond en beitelsporen komen terug. Vlekken in het steen worden per ongeluk hobbels."],["Verfijnde versie","De vlekken zijn weg. Zuil, boek, bont, haar en baret zijn opnieuw uitgewerkt."],["De 3D-print","Wit en zwart plastic, ongeveer 12 centimeter hoog met sokkel. Geprint en gefotografeerd door Peter Boel, KB nationale bibliotheek, op 29 december 2026."]];
 const $=i=>document.getElementById(i);
-$("schuif").addEventListener("input",e=>{const n=+e.target.value,[a,b]=S[n],k=n?`Stap ${n}`:"Vooraf";$("plaat").src=`site/stappen/${n?"stap-"+n:"vooraf"}.jpg`;$("plaat").alt=`${k}: ${a}`;$("nr").textContent=n?`Stap ${n} van 9`:k;$("naam").textContent=a;$("wat").textContent=b;e.target.setAttribute("aria-valuetext",`${k}: ${a}`)});
-addEventListener("load",()=>{for(let i=1;i<10;i++)new Image().src=`site/stappen/stap-${i}.jpg`});
+$("schuif").addEventListener("input",e=>{const n=+e.target.value,[a,b]=S[n],k=n?`Stap ${n}`:"Vooraf";$("plaat").src=`site/stappen/${n?"stap-"+n:"vooraf"}.jpg`;$("plaat").alt=`${k}: ${a}`;$("nr").textContent=n?`Stap ${n} van 10`:k;$("naam").textContent=a;$("wat").textContent=b;e.target.setAttribute("aria-valuetext",`${k}: ${a}`)});
+addEventListener("load",()=>{for(let i=1;i<11;i++)new Image().src=`site/stappen/stap-${i}.jpg`});
 // Maatlijn naast het beeld: volgt de camera
 const mv=$("mv"),sv=$("lijn");
 ["onder","boven"].forEach((n,i)=>{const h=document.createElement("div");h.slot="hotspot-"+n;h.dataset.position=`0m ${i?2.3:0}m 0m`;mv.append(h)});

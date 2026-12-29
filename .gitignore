@@ -17,3 +17,6 @@ __pycache__/
 *.bgcode
 *.npz
 *.tmp
+
+# Originelen van de print: bevatten een locatie, dus niet publiceren
+3d-modellen/printen/resultaten/
