@@ -33,4 +33,4 @@ Alleen bekeken om de hoogte te schatten, niet opgenomen: [Women Tech Storm 2018 
 
 ## KB-logo
 
-Op het schildje en de voet van de buste staat het KB-logo, nagetekend van [Logo Koninklijke Bibliotheek wordmark.svg](https://commons.wikimedia.org/wiki/File:Logo_Koninklijke_Bibliotheek_wordmark.svg). Koninklijke Bibliotheek, CC BY-SA 3.0. Het logo kan daarnaast als merk beschermd zijn: gebruik het niet alsof een eigen product van de KB komt. Wie een versie zonder logo wil, gebruikt `erasmus-heel-beeld.stl`.
+Op het schildje, de voet van de buste en onderaan de website (in wit) staat het KB-logo, nagetekend van [Logo Koninklijke Bibliotheek wordmark.svg](https://commons.wikimedia.org/wiki/File:Logo_Koninklijke_Bibliotheek_wordmark.svg). Koninklijke Bibliotheek, CC BY-SA 3.0. Het logo kan daarnaast als merk beschermd zijn: gebruik het niet alsof een eigen product van de KB komt. Wie een versie zonder logo wil, gebruikt `erasmus-heel-beeld.stl`.

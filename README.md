@@ -79,6 +79,8 @@ index.html, site/ de website (GitHub Pages)
 
 ## Licentie
 
+Dit is geen officieel project van de KB.
+
 De inhoud van deze repo valt onder [CC BY-SA 4.0](LICENSE): je mag alles gebruiken, aanpassen en delen, ook commercieel, met naamsvermelding en onder dezelfde licentie.
 
 > Erasmus in 3D, Olaf Janssen / KB, nationale bibliotheek, CC BY-SA 4.0

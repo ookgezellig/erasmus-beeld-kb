@@ -1,5 +1,5 @@
 """Maakt bouwverhaal.html uit BOUWVERHAAL.md, en zet in beide pagina's een versienummer achter stijl en script, zodat browsers geen oude kopie gebruiken. Gebruik: python site/bouw.py (nodig: pip install markdown)"""
-import re, markdown, pathlib, hashlib
+import re, markdown, pathlib, hashlib, datetime, zoneinfo
 from PIL import Image
 W = pathlib.Path(__file__).resolve().parent.parent
 REPO = 'https://github.com/ookgezellig/erasmus-beeld-kb/'
@@ -37,13 +37,17 @@ nav = los(koppen[:eerste]) + '<ol>' + ''.join(f'<li><a href="#{i}">{re.sub(r"^[0
 {h}
 </article>
 </main>
-<footer><div class="maat"><p>Olaf Janssen / KB, nationale bibliotheek, 2026. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl">CC BY-SA 4.0</a>. Foto's van Wikimedia Commons en het KB-logo hebben <a href="{REPO}blob/main/BRONNEN.md">eigen makers en voorwaarden</a>.</p></div></footer>
+<footer></footer>
 </body>
 </html>
 ''', encoding='utf-8')
 print(len(koppen), 'hoofdstukken')
 
+# Dezelfde voet (site/voet.html) op alle pagina's, met de datum van vandaag
+d = datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Amsterdam')).date(); MAAND = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
+voet = (W/'site/voet.html').read_text(encoding='utf-8').strip().replace('DATUM', f'<time datetime="{d}">{d.day} {MAAND[d.month-1]} {d.year}</time>')
 for naam in ('index.html', 'bouwverhaal.html'):
     p = W/naam; s = p.read_text(encoding='utf-8')
     s = re.sub(r'"(site/(?:stijl[.]css|drieluik[.]js))(?:[?]v=\w+)?"', lambda m: f'"{m[1]}?v={hashlib.sha1((W/m[1]).read_bytes()).hexdigest()[:8]}"', s)
+    s, n = re.subn(r'<footer.*?</footer>', lambda m: voet, s, flags=re.S); assert n == 1, naam
     p.write_text(s, encoding='utf-8')

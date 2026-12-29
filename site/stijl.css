@@ -86,6 +86,11 @@ th{font-weight:700}
 
 footer{background:var(--inkt);color:#dfe6f0;padding:3rem 0;font-size:1.1rem}
 footer a:hover{color:var(--steen)}
+.voet{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,5fr);gap:2rem 3rem}
+.voet img{height:5.5rem;width:auto;margin-bottom:1.2rem}
+.voet h2{font-size:1.7rem;margin-bottom:.5rem}
+.voet p{margin-bottom:.8em}
+.voet .datum{grid-column:1/-1;max-width:none;margin:0;padding-top:1.2rem;border-top:1px solid rgb(223 230 240/.3)}
 
 /* Bouwverhaal */
 .kruim{background:var(--wand);color:var(--steen);padding:1.1rem 0}
@@ -108,7 +113,7 @@ footer a:hover{color:var(--steen)}
  .zaal .maat{grid-template-columns:1fr;gap:0}
  .zaal .tekst{padding:2.5rem 0 0}
  .beeld{height:78svh}
- .kop,.tweeluik,.verhaal,.drieluikvak{grid-template-columns:1fr}
+ .kop,.tweeluik,.verhaal,.drieluikvak,.voet{grid-template-columns:1fr}
  .drieluik .naam{font-size:.92rem;top:.5rem}
  .volknop{bottom:.6rem;right:.6rem}
  .verhaal{gap:2rem;padding-top:2rem}

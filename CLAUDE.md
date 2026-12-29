@@ -4,6 +4,7 @@
 
 ## Afspraken
 
+- Dit is geen officieel project van de KB. Laat dat duidelijk staan in de voet en de README.
 - Schrijf in het Nederlands, in gewone taal. Lezers zijn collega's zonder 3D-kennis.
 - Push alleen naar GitHub als Olaf dat vraagt.
 - Licentie is CC BY-SA 4.0. Foto's van Commons en het KB-logo houden hun eigen maker en voorwaarden: werk `BRONNEN.md` bij als er bronmateriaal bij komt.
@@ -24,6 +25,7 @@
 - `index.html` is met de hand gemaakt. `bouwverhaal.html` komt uit `BOUWVERHAAL.md`: draai na een wijziging `python site/bouw.py`. Doe dat ook na een wijziging in `stijl.css` of `drieluik.js`: het script zet er een versienummer achter, anders tonen browsers een oude kopie.
 - `site/`: stijl, lettertypen, model-viewer en een licht 3D-model (`erasmus.glb`, gemaakt met `scripts/5-renders/glbklein.py`). Alles staat lokaal, er wordt niets van andere sites geladen.
 - Drieluik (voorstudie, model, foto): `site/drieluik.js`, beelden uit `scripts/5-renders/drieluik.py`. Naar het voorbeeld van Olafs fonteinproject.
+- De voet met colofon, rechten en datum staat in `site/voet.html`. `site/bouw.py` zet hem op alle pagina's en vult de datum van vandaag in. Draai het script dus voor elke push.
 - Printtijden en maten staan op twee plekken: `README.md` en `index.html`.
 
 ## Stand van zaken (29 december 2026)
