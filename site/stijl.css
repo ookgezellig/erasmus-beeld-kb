@@ -86,6 +86,9 @@ section.deel{padding:clamp(3.5rem,8vw,6.5rem) 0}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{text-align:left;padding:.7em 1.2em .7em 0;border-bottom:1px solid color-mix(in srgb,var(--inkt) 28%,transparent);vertical-align:top}
 th{font-weight:700}
+.metfoto{display:grid;grid-template-columns:minmax(0,1fr) 17rem;gap:2rem 3rem;align-items:start;margin-top:1.4rem}
+.metfoto figure{margin:0}
+.metfoto figcaption{font-size:1rem;line-height:1.35;color:var(--lei);margin-top:.5em}
 .tweeluik{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 3rem;align-items:start}
 
 footer{background:var(--inkt);color:#dfe6f0;padding:3rem 0;font-size:1.1rem}
@@ -120,7 +123,8 @@ footer a:hover{color:var(--steen)}
  .zaal .maat{grid-template-columns:1fr;gap:0}
  .zaal .tekst{padding:2.5rem 0 0}
  .beeld{height:78svh}
- .kop,.tweeluik,.verhaal,.vierluikvak,.voet{grid-template-columns:1fr}
+ .metfoto figure{max-width:20rem}
+ .kop,.tweeluik,.metfoto,.verhaal,.vierluikvak,.voet{grid-template-columns:1fr}
  .vierluik .naam{font-size:.92rem;top:.5rem}
  th,td{padding-right:.55em;font-size:.98rem;line-height:1.35}
  .volknop{bottom:.6rem;right:.6rem}
