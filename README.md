@@ -33,7 +33,7 @@ De maten zijn zo gekozen dat een print binnen een middag in een makerspace past.
 | Printer | Prusa CORE One | Bambu Lab H2S |
 | Nozzle | 0,4 mm | 0,4 mm |
 | Materiaal | PLA | PETG van JAYO, wit en zwart |
-| Hoogte met sokkel | 12,2 cm | Ongeveer 12 cm |
+| Hoogte met sokkel | 12,2 cm | 12 cm |
 | Printtijd | 2 u 07 | 2,5 uur |
 | Laagdikte | 0,20 mm | Waarschijnlijk 0,20 mm, afgeleid uit de timelapse |
 | Vulling | 15% | Niet bekend |
