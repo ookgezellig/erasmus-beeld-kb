@@ -1,5 +1,5 @@
-"""Maakt bouwverhaal.html uit BOUWVERHAAL.md. Gebruik: python site/bouw.py (nodig: pip install markdown)"""
-import re, markdown, pathlib
+"""Maakt bouwverhaal.html uit BOUWVERHAAL.md, en zet in beide pagina's een versienummer achter stijl en script, zodat browsers geen oude kopie gebruiken. Gebruik: python site/bouw.py (nodig: pip install markdown)"""
+import re, markdown, pathlib, hashlib
 from PIL import Image
 W = pathlib.Path(__file__).resolve().parent.parent
 REPO = 'https://github.com/ookgezellig/erasmus-beeld-kb/'
@@ -42,3 +42,8 @@ nav = los(koppen[:eerste]) + '<ol>' + ''.join(f'<li><a href="#{i}">{re.sub(r"^[0
 </html>
 ''', encoding='utf-8')
 print(len(koppen), 'hoofdstukken')
+
+for naam in ('index.html', 'bouwverhaal.html'):
+    p = W/naam; s = p.read_text(encoding='utf-8')
+    s = re.sub(r'"(site/(?:stijl[.]css|drieluik[.]js))(?:[?]v=\w+)?"', lambda m: f'"{m[1]}?v={hashlib.sha1((W/m[1]).read_bytes()).hexdigest()[:8]}"', s)
+    p.write_text(s, encoding='utf-8')
