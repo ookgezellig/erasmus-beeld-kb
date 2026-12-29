@@ -64,7 +64,12 @@ section.deel{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .vierluikscherm.groot{position:fixed;inset:0;z-index:60;width:auto;display:grid;place-items:center;background:#161d1a}
 .vierluikscherm.groot .vierluik{width:min(100vw,100vh)}
 .vierluikvol{overflow:hidden}
-.kiezer{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem;font-size:1.05rem}
+.vierluik .streep[hidden]{display:none}
+.lagen{border:0;margin:.9rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.lagen legend{padding:0;font-weight:700}
+.lagen label{display:flex;align-items:center;gap:.5rem;min-height:44px;cursor:pointer}
+.lagen input{width:1.25rem;height:1.25rem;margin:0;accent-color:var(--inkt)}
+.kiezer{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem;font-size:1rem}
 .kiezer button{font:inherit;color:inherit;background:none;border:1px solid currentColor;padding:.35em .7em;min-height:44px;cursor:pointer}
 .kiezer button:hover{color:var(--maat)}
 .kiezer button[aria-pressed=true]{background:var(--inkt);color:#fff}

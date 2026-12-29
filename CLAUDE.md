@@ -24,7 +24,7 @@
 - https://ookgezellig.github.io/erasmus-beeld-kb/ (GitHub Pages, branch `main`, map `/`). Een push naar `main` zet de site live.
 - `index.html` is met de hand gemaakt. `bouwverhaal.html` komt uit `BOUWVERHAAL.md`: draai na een wijziging `python site/bouw.py`. Doe dat ook na een wijziging in `stijl.css` of `vierluik.js`: het script zet er een versienummer achter, anders tonen browsers een oude kopie.
 - `site/`: stijl, lettertypen, model-viewer en een licht 3D-model (`erasmus.glb`, gemaakt met `scripts/5-renders/glbklein.py`). Alles staat lokaal, er wordt niets van andere sites geladen.
-- Vierluik (voorstudie, foto, model, print): `site/vierluik.js`, beelden uit `scripts/5-renders/vierluik.py`. Naar het voorbeeld van Olafs fonteinproject.
+- Vierluik (voorstudie, foto, model, print): lagen kunnen aan en uit. `site/vierluik.js`, beelden uit `scripts/5-renders/vierluik.py`. Naar het voorbeeld van Olafs fonteinproject.
 - De voet met colofon, rechten en datum staat in `site/voet.html`. `site/bouw.py` zet hem op alle pagina's en vult de datum van vandaag in. Draai het script dus voor elke push.
 - Printtijden en maten staan op twee plekken: `README.md` en `index.html`.
 
