@@ -234,6 +234,9 @@ Op 29 december 2026, vijf dagen na de eerste schets, stond Erasmus op tafel. Pet
 | **Printer** | Bambu Lab H2S, met een nozzle van 0,4 mm |
 | **Materiaal** | PETG van JAYO, wit voor het beeld en zwart voor de sokkel |
 | **Printtijd** | 2,5 uur. Berekend was 2 uur en 7 minuten, maar voor een andere printer en voor PLA |
+| **Laagdikte** | 0,2 mm |
+| **Vulling** | 15% |
+| **Filament** | 36 gram. Berekend was 42 gram, voor PLA |
 | **Hoogte** | 12 cm met sokkel. Het witte beeld alleen is ruim 10 cm |
 
 PETG is een plastic dat taaier is dan het gebruikelijke PLA. Frisdrankflessen zijn van een verwant materiaal.
@@ -242,7 +245,7 @@ PETG is een plastic dat taaier is dan het gebruikelijke PLA. Frisdrankflessen zi
 
 [![Timelapse van het printen, 26 seconden, zonder geluid. Peter Boel, KB nationale bibliotheek, 29 december 2026](bronmateriaal/print-peter-boel/timelapse-van-het-printen.jpg)](bronmateriaal/print-peter-boel/timelapse-van-het-printen.mp4)
 
-**De hoogte klopt.** Het beeldje is volgens Peter 12 cm hoog, met sokkel. Het bestand is 12,2 cm. De timelapse past daarbij: op ongeveer 609 beeldjes wordt geprint, vermoedelijk één per laag. Bij lagen van 0,2 mm, de gebruikelijke dikte, is dat ook 12,2 cm.
+**De hoogte klopt.** Het beeldje is volgens Peter 12 cm hoog, met sokkel. Het bestand is 12,2 cm. De timelapse past daarbij: op ongeveer 609 beeldjes wordt geprint, vermoedelijk één per laag. Bij lagen van 0,2 mm is dat ook 12,2 cm.
 
 **De steunen.** Een printer kan niet in de lucht printen. Onder de mouw en de kin bouwde hij daarom dikke steunen mee, die er na afloop af gaan:
 

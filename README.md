@@ -35,9 +35,9 @@ De maten zijn zo gekozen dat een print binnen een middag in een makerspace past.
 | Materiaal | PLA | PETG van JAYO, wit en zwart |
 | Hoogte met sokkel | 12,2 cm | 12 cm |
 | Printtijd | 2 u 07 | 2,5 uur |
-| Laagdikte | 0,20 mm | Waarschijnlijk 0,20 mm, afgeleid uit de timelapse |
-| Vulling | 15% | Niet bekend |
-| Filament | 42 g | Niet bekend |
+| Laagdikte | 0,20 mm | 0,20 mm |
+| Vulling | 15% | 15% |
+| Filament | 42 g | 36 g |
 
 <img src="beelden/buste-draaiend.gif" width="320" alt="De buste, draaiend"> <img src="beelden/buste-voor-en-achter.jpg" width="560" alt="De buste van voren en van achteren, met tekst op de voet">
 

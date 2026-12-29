@@ -32,7 +32,7 @@
 
 - De voorstudie van Royer (Rijksmuseum, RP-T-2023-168) is toegevoegd als "Vooraf". Hij is **niet** gebruikt voor het model: zeg dat er steeds bij. Waarom de zuil erbij kwam, is een gok.
 - Het verfijnde model (stap 9) is de huidige versie. Op 29 december printte Peter Boel (KB) het hele beeld: stap 12 in het bouwverhaal, stap 10 in de schuif op de site.
-- Hoogte van die print: 12 cm met sokkel, bevestigd door Peter. Laagdikte (waarschijnlijk 0,20 mm), vulling en filament moet hij nog doorgeven.
+- Hoogte van die print: 12 cm met sokkel, bevestigd door Peter. Ook van hem: laagdikte 0,2 mm, 15% vulling, 36 gram PETG, 2,5 uur.
 - De originelen van Peters foto's bevatten een locatie. Ze staan alleen lokaal in `3d-modellen/printen/resultaten` (in `.gitignore`). Zijn materiaal is gebruikt met toestemming, en valt niet onder CC BY-SA.
 - Nog te doen: de echte hoogte meten en verwerken, eventueel een animatie waarin Erasmus tot leven komt.
 - Zwakke plekken: kwastje aan de gordel, rechterhand zonder nagels, bont van de kraag te grof.
