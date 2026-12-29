@@ -49,7 +49,7 @@ inp.forEach((k, i) => k.addEventListener('input', () => { const m = grens.findIn
 vinkjes.forEach((k, i) => k.addEventListener('change', () => { lagen(aan.map((x, j) => j === i ? k.checked : x)); buur() }));
 kiezers.forEach((k, i) => k.onclick = () => { lagen(aan.map((_, j) => !i || j === i - 1)); buur() });
 // Volledig scherm. Kan de browser dat niet, zoals op een iPhone, dan vult het beeld de hele pagina
-const doos = el.parentNode, knop = doos.querySelector('.volknop'), html = document.documentElement; let groot = false;
+const doos = el.closest('.vierluikdoos'), knop = doos.querySelector('.volknop'), html = document.documentElement; let groot = false;
 const vol = ja => { if (ja === groot) return; groot = ja; doos.classList.toggle('groot', ja); html.classList.toggle('vierluikvol', ja); const t = ja ? 'Volledig scherm sluiten' : 'Volledig scherm'; knop.title = t; knop.setAttribute('aria-label', t); toon(); if (!ja) el.scrollIntoView({ block: 'center', behavior: 'instant' }) };
 knop.onclick = async () => { if (groot) { if (document.fullscreenElement) await document.exitFullscreen().catch(() => { }); return vol(false) } vol(true); try { await doos.requestFullscreen({ navigationUI: 'hide' }) } catch { } };
 document.addEventListener('fullscreenchange', () => { if (groot && !document.fullscreenElement) vol(false) });
